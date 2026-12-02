@@ -1,0 +1,203 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s20" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s20-in" class="in">
+      <div id="s20-head" class="head"><span class="word"><span class="ch">O</span><span class="ch">n</span><span class="ch">e</span></span><span class="word"><span class="ch">a</span><span class="ch">c</span><span class="ch">c</span><span class="ch">o</span><span class="ch">u</span><span class="ch">n</span><span class="ch">t</span><span class="ch">,</span></span><span class="word"><span class="hl"></span><span class="ch">o</span><span class="ch">n</span><span class="ch">e</span></span><span class="word"><span class="hl"></span><span class="ch">s</span><span class="ch">c</span><span class="ch">r</span><span class="ch">e</span><span class="ch">e</span><span class="ch">n</span></span><span class="word"><span class="ch">a</span><span class="ch">t</span></span><span class="word"><span class="ch">a</span></span><span class="word"><span class="ch">t</span><span class="ch">i</span><span class="ch">m</span><span class="ch">e</span><span class="ch">.</span></span></div>
+      <div id="s20-drift" class="drift">
+<div id="s20-p" class="rig" style="left:273.0px;top:263.8px;width:1374.0px;height:772.5px"><div class="cmp" style="width:916px;height:515px;zoom:1.5"><div
+                data-pencil-id="v70j6"
+                data-pencil-name="Live video player"
+                style="align-items: center; background-color: #10151C; border-radius: 4px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 515px; justify-content: flex-end; overflow: hidden; position: relative; width: 100%"
+              >
+                <div
+                  data-pencil-id="tItmK"
+                  data-pencil-name="Fictional artist — live concert on stage"
+                  style="background-image: url('assets/still-60.jpg'); background-position: center; background-repeat: no-repeat; background-size: cover; box-sizing: border-box; height: 515px; left: 0px; position: absolute; top: 0px; width: 916px; z-index: 0"
+                ><video id="s20-v" class="clip vid" src="assets/got.mp4" data-start="0" data-duration="6.0" data-media-start="40.00" data-track-index="0" muted playsinline style=""></video></div>
+                <div
+                  data-pencil-id="w5Oey"
+                  data-pencil-name="Device limit player overlay"
+                  style="align-items: center; background-color: #080808D9; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; height: 515px; justify-content: center; left: 0px; padding: 64px 120px; position: absolute; top: 0px; width: 916px; z-index: 1"
+                >
+                  <svg
+                    data-pencil-id="gIWoM"
+                    data-pencil-name="Device limit icon"
+                    viewBox="0 0 36 36"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="monitor-smartphone"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 36px; overflow: visible; width: 36px"
+                  >
+                    <path
+                      d="M5.291 4.57q-1.186 .185-2.145 .958-.949 .774-1.379 1.925l-.036 .07q-.114 .361-.149 .616-.035 .395-.07 1.476v4.351q-.035 5.546 .035 5.976 .07 .791 .431 1.547 .395 .835 1.133 1.45 .739 .607 1.679 .897l.396 .141h8.314v3.023h-1.547q-1.547 0-1.766 .035-.686 .141-1.011 .791-.317 .651-.035 1.301 .114 .211 .29 .413 .184 .193 .413 .308 .237 .105 .896 .14 .668 .035 3.692 .035l3.893-.035 .29-.105q.536-.29 .747-.826 .22-.545 .018-1.081-.193-.545-.73-.835-.219-.071-.369-.088-.14-.018-.817-.053h-.94v-3.023h.94q.677 0 .852-.018 .185-.018 .343-.105 .167-.097 .378-.308 .22-.22 .325-.413 .115-.202 .115-.633 0-.431-.106-.65-.255-.431-.721-.686l-.219-.141h-6.372q-6.372-.035-6.513-.07-.615-.255-.905-.826l-.106-.255v-11.268l.106-.254q.114-.211 .342-.422 .238-.22 .449-.308 .219-.097 1.441-.097h15.451q1.582 0 2.013 .071 .325 .035 .466 .149l.07 .07q.22 .141 .325 .326 .22 .281 .255 .588 .035 .308 .071 1.82 0 1.371 .017 1.643 .018 .264 .106 .466 .096 .194 .307 .413 .22 .211 .448 .326 .238 .105 .616 .087 .378-.017 .633-.123 .536-.29 .755-.835 .071-.175 .071-.465v-1.653q0-1.907-.071-2.267-.255-1.301-1.142-2.233-.879-.94-2.206-1.301l-.361-.07-9.545-.035q-9.501 0-9.861 .07zM26.35 16.559q-.897 .105-1.732 .632-.826 .519-1.327 1.275-.431 .65-.65 1.406l-.106 .396-.035 5.001q0 5.009 .035 5.37 .185 1.221 .976 2.197 .791 .967 1.942 1.397 .501 .185 .949 .22 .457 .035 2.145 .035h2.092l.43-.105q.651-.185 1.134-.466 .484-.29 .949-.756 .475-.474 .756-.958 .29-.483 .475-1.134l.105-.43 .036-4.825q0-3.78-.036-4.659-.035-.887-.14-1.353-.29-1.011-1.011-1.802-.721-.791-1.696-1.187-.536-.219-1.011-.254-.466-.036-2.153-.036-1.978 0-2.127 .036zM30.243 19.547q.791 .105 1.117 .826l.105 .255v9.721l-.07 .219q-.326 .712-1.011 .897-.22 .035-1.978 .035l-1.801-.035-.255-.106q-.211-.114-.431-.342-.211-.238-.308-.449-.087-.219-.087-.87v-9.105l.105-.22q.185-.325 .466-.554 .29-.237 .65-.272 .255-.07 1.749-.07 1.494 0 1.749 .07z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="JfW4C"
+                    data-pencil-name="Device limit title"
+                    style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 24px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: center; width: 100%'
+                  >
+                    Akunmu lagi dipakai nonton di perangkat lain
+                  </div>
+                  <div
+                    data-pencil-id="VTrBm"
+                    data-pencil-name="Active streaming device metadata"
+                    style='box-sizing: border-box; color: #A8A8A8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 20px; text-align: center; width: 100%'
+                  >
+                    iPhone · Chrome · mulai 19.02
+                  </div>
+                  <div
+                    data-pencil-id="tihIu"
+                    data-pencil-name="Device limit recovery instructions"
+                    style='box-sizing: border-box; color: #C5C5C5; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 21px; text-align: center; width: 100%'
+                  >
+                    Satu akun cuma bisa nonton live di satu perangkat sekaligus. Berhenti nonton di
+                    perangkat itu dulu, lalu coba lagi di sini.
+                  </div>
+                  <div
+                    data-pencil-id="PobpG"
+                    data-pencil-name="Recheck streaming session"
+                    style="align-items: center; background-color: #FFFFFF; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: center; padding: 11px 18px; width: fit-content"
+                  >
+                    <div
+                      data-pencil-id="BXLyu"
+                      data-pencil-name="Retry label"
+                      style='box-sizing: border-box; color: #111111; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                    >
+                      Coba Lagi
+                    </div>
+                  </div>
+                </div>
+              </div></div></div><div id="s20-dim" class="rig" style="left:273px;top:263.75px;width:1374px;height:772.5px;background:#000;opacity:0;border-radius:12px"></div><div id="s20-dlg" class="rig" style="left:504.0px;top:440.6px;width:912.0px;height:438.9px"><div class="cmp" style="width:480px;height:231px;zoom:1.9"><div
+          data-pencil-id="jWpUZ"
+          data-pencil-name="Device limit information dialog"
+          style="align-items: flex-start; background-color: #242424; border-radius: 12px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 20px; height: fit-content; justify-content: flex-start; outline-offset: -0.5px; outline: 1px solid #444444; padding: 28px; width: 480px"
+        >
+          <div
+            data-pencil-id="X4ZVks"
+            data-pencil-name="Device limit dialog heading"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 16px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="k6mWQ"
+              data-pencil-name="Device limit dialog title"
+              style='box-sizing: border-box; color: #FFFFFF; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left'
+            >
+              Satu akun, satu perangkat
+            </div>
+            <svg
+              data-pencil-id="gw1tb"
+              data-pencil-name="Close device limit information"
+              viewBox="0 0 20 20"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="x"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+            >
+              <path
+                d="M4.78 4.199q-.361 .122-.542 .44-.058 .122-.058 .361 0 .239 .058 .361 .064 .117 2.32 2.378l2.26 2.261-2.26 2.261q-2.256 2.261-2.32 2.383-.058 .117-.058 .336 0 .22 .049 .342 .053 .117 .19 .259 .142 .137 .259 .191 .122 .048 .342 .048 .219 0 .336-.058 .123-.064 2.383-2.32l2.261-2.26 2.261 2.26q2.261 2.256 2.378 2.32 .122 .058 .342 .058 .219 0 .336-.048 .123-.054 .259-.191 .142-.142 .191-.259 .053-.122 .053-.342 0-.219-.063-.336-.059-.122-2.315-2.383l-2.26-2.261 2.26-2.261q2.256-2.261 2.315-2.378 .063-.122 .063-.361 0-.239-.058-.361-.142-.24-.401-.381-.083-.039-.141-.059-.059-.019-.22-.019-.161 0-.22 .019-.058 .02-.161 .059-.141 .083-2.378 2.324l-2.241 2.236-4.038-4.018q-.444-.42-.601-.542-.122-.078-.283-.078h-.039q-.2 0-.259 .019z"
+                fill="#ffffff"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-id="W6ouKf"
+            data-pencil-name="Device limit explanation"
+            style='box-sizing: border-box; color: #BBBBBB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 21px; text-align: left; width: 100%'
+          >
+            Kamu bisa nonton live di satu perangkat dalam satu waktu. Kalau mau pindah ke perangkat
+            lain, berhenti nonton di sini dulu, ya.
+          </div>
+          <div
+            data-pencil-id="KIjqz"
+            data-pencil-name="Device limit dialog actions"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-end; width: 100%"
+          >
+            <div
+              data-pencil-id="bzm5U"
+              data-pencil-name="Acknowledge device limit"
+              style="align-items: center; background-color: #FFFFFF; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: center; padding: 11px 18px; width: fit-content"
+            >
+              <div
+                data-pencil-id="X9P1nG"
+                data-pencil-name="Acknowledge label"
+                style='box-sizing: border-box; color: #111111; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Oke, Mengerti
+              </div>
+            </div>
+          </div>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 6.0;
+tl.fromTo("#s20-in", { opacity: 0, x: 110, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.75, ease: "power3.out" }, 0);
+tl.to("#s20-in", { opacity: 0, x: -110, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s20-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s20-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s20-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+
+pop("#s20-p", 0.3, -3, 0.9, 120, 0.9);
+tl.fromTo(P("#s20-p", "w5Oey"), { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.3);
+tl.fromTo("#s20-p", { x: 0 }, { x: 12, duration: 0.05, repeat: 5, yoyo: true, ease: "none", immediateRender: false }, 1.35);
+tl.fromTo("#s20-dim", { opacity: 0 }, { opacity: 0.5, duration: 0.3 }, 3.6);
+pop("#s20-dlg", 3.7, 6, 0.6, 60, 0.7);
+
+headIn(0.25);
+window.__timelines["s20"] = tl;
+  </script>
+</template>

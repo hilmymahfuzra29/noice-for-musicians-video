@@ -1,0 +1,124 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s11-in" class="in">
+      <div id="s11-head" class="head"><span class="word"><span class="ch">T</span><span class="ch">h</span><span class="ch">e</span></span><span class="word"><span class="ch">s</span><span class="ch">h</span><span class="ch">o</span><span class="ch">w</span></span><span class="word"><span class="ch">e</span><span class="ch">n</span><span class="ch">d</span><span class="ch">s</span><span class="ch">.</span></span><span class="word"><span class="ch">T</span><span class="ch">h</span><span class="ch">e</span></span><span class="word"><span class="hl"></span><span class="ch">r</span><span class="ch">e</span><span class="ch">p</span><span class="ch">l</span><span class="ch">a</span><span class="ch">y</span></span><span class="word"><span class="hl"></span><span class="ch">s</span><span class="ch">t</span><span class="ch">a</span><span class="ch">y</span><span class="ch">s</span><span class="ch">.</span></span></div>
+      <div id="s11-drift" class="drift">
+<div id="s11-p" class="rig" style="left:273.0px;top:263.8px;width:1374.0px;height:772.5px"><div class="cmp" style="width:916px;height:515px;zoom:1.5"><div
+                data-pencil-id="NQi5y"
+                data-pencil-name="Live video player"
+                style="align-items: center; background-color: #10151C; border-radius: 4px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 515px; justify-content: flex-end; overflow: hidden; position: relative; width: 100%"
+              >
+                <div
+                  data-pencil-id="xZfrH"
+                  data-pencil-name="Fictional artist — live concert on stage"
+                  style="background-image: url('assets/still-60.jpg'); background-position: center; background-repeat: no-repeat; background-size: cover; box-sizing: border-box; height: 515px; left: 0px; position: absolute; top: 0px; width: 916px; z-index: 0"
+                ><video id="s11-v" class="clip vid" src="assets/got.mp4" data-start="0" data-duration="7.0" data-media-start="75.00" data-track-index="0" muted playsinline style=""></video></div>
+                <div
+                  data-pencil-id="GuC4B"
+                  data-pencil-name="Stream ended — replay coming soon"
+                  style="align-items: center; background-color: #080808D9; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; height: 515px; justify-content: center; left: 0px; padding: 64px; position: absolute; top: 0px; width: 916px; z-index: 1"
+                >
+                  <svg
+                    data-pencil-id="R0z8Vu"
+                    data-pencil-name="Terima kasih sudah menonton! icon"
+                    viewBox="0 0 36 36"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="circle-check"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 36px; overflow: visible; width: 36px"
+                  >
+                    <path
+                      d="M17.209 1.547q-2.988 .105-5.73 1.301-2.734 1.186-4.896 3.26-2.153 2.066-3.454 4.764-1.257 2.593-1.547 5.546-.07 .501-.07 1.582 0 1.081 .07 1.582 .29 2.953 1.547 5.546 1.696 3.603 4.878 6.012 3.19 2.408 7.075 3.093 1.371 .255 2.918 .255 1.942 0 3.683-.395 1.749-.396 3.48-1.222 3.243-1.591 5.564-4.377 2.32-2.786 3.225-6.284 .756-2.874 .466-5.792-.29-2.918-1.547-5.581-1.511-3.094-4.166-5.361-2.645-2.268-5.95-3.279-2.593-.791-5.546-.65zM19.696 4.605q2.769 .361 5.124 1.749 2.356 1.389 4.017 3.622 2.127 2.838 2.593 6.547 .035 .431 .035 1.477 0 1.046-.035 1.477-.361 2.988-1.855 5.475-1.494 2.479-3.946 4.175-1.222 .861-2.698 1.441-1.477 .572-3.059 .791-.65 .106-1.872 .106-1.222 0-1.872-.106-2.769-.395-5.036-1.766-2.268-1.371-3.929-3.569-2.127-2.838-2.593-6.547-.035-.431-.035-1.477 0-1.046 .035-1.477 .361-2.882 1.723-5.273 1.371-2.391 3.683-4.087 1.397-1.046 3.102-1.723 1.714-.685 3.41-.835l.651-.07q.246-.035 1.221 0 .976 .035 1.336 .07zM22.14 13.535q-.176 .07-.325 .132-.141 .053-2.734 2.637l-2.557 2.557-1.046-1.037q-.686-.685-.932-.87-.325-.29-.51-.36-.176-.071-.501-.071-.325 0-.43 .036-.106 .035-.255 .105-.466 .255-.721 .686-.106 .219-.106 .65v.035q0 .361 .088 .545 .097 .176 .457 .571 .247 .29 1.257 1.301l.106 .106q1.081 1.081 1.424 1.406 .342 .316 .518 .395 .36 .176 .756 .141 .395-.035 .721-.255 .184-.14 3.313-3.269 2.233-2.233 2.698-2.734 .475-.51 .545-.694 .246-.712-.149-1.345-.396-.633-1.151-.668-.326-.035-.466 0z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="I8xu7Z"
+                    data-pencil-name="Stream ended title"
+                    style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 24px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: center; width: 100%'
+                  >
+                    Live sudah selesai
+                  </div>
+                  <div
+                    data-pencil-id="Q7Z8o"
+                    data-pencil-name="Replay availability subtitle"
+                    style='box-sizing: border-box; color: #C5C5C5; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 21px; text-align: center; width: 100%'
+                  >
+                    Sampai bertemu di acara selanjutnya, ya!
+                  </div>
+                </div>
+              </div></div><div id="s11-rep" class="pill" style="left:30px;top:26px;background:#FAD810;color:#121212;opacity:0;font-size:32px">↺ REPLAY</div></div><div id="s11-shelf" class="rig" style="left:330px;top:590px;font:700 30px 'Readex Pro';opacity:0">Gen on Track — Episodes</div><div id="s11-c0" class="card" style="left:770px;top:640px;width:380px;height:214px;background:url('assets/still-15.jpg') center/cover"><div class="pill" style="right:12px;bottom:12px;background:rgba(0,0,0,0.7);color:#fff;font-size:16px;padding:3px 10px">45:20</div></div><div id="s11-c1" class="card" style="left:1190px;top:640px;width:380px;height:214px;background:url('assets/still-95.jpg') center/cover"><div class="pill" style="right:12px;bottom:12px;background:rgba(0,0,0,0.7);color:#fff;font-size:16px;padding:3px 10px">38:12</div></div><div id="s11-c2" class="card" style="left:1610px;top:640px;width:380px;height:214px;background:url('assets/still-7.jpg') center/cover"><div class="pill" style="right:12px;bottom:12px;background:rgba(0,0,0,0.7);color:#fff;font-size:16px;padding:3px 10px">51:03</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 7.0;
+tl.fromTo("#s11-in", { opacity: 0, x: 110, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.75, ease: "power3.out" }, 0);
+tl.to("#s11-in", { opacity: 0, x: -110, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s11-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s11-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s11-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+
+pop("#s11-p", 0.3, 0, 0.92, 120, 0.9);
+tl.fromTo(P("#s11-p", "GuC4B"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.8);
+tl.to(P("#s11-p", "GuC4B"), { opacity: 0, duration: 0.3 }, 3.2);
+tl.fromTo("#s11-rep", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 3.3);
+tl.to("#s11-p", { x: 57.0, y: 376.2, scale: 0.2766, transformOrigin: "0% 0%", duration: 1.0, ease: "power3.inOut" }, 3.4);
+tl.fromTo("#s11-shelf", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 4.1);
+[0, 1, 2].forEach((i) => pop("#s11-c" + i, 4.2 + i * 0.15, 0, 0.8, 60, 0.6));
+
+headIn(0.25);
+window.__timelines["s11"] = tl;
+  </script>
+</template>

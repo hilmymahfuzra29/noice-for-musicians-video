@@ -1,0 +1,74 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s01-in" class="in">
+      
+      <div id="s01-drift" class="drift">
+<div id="s01-lock" class="rig" style="left:0;top:0;width:1920px;height:1080px;display:flex;align-items:center;justify-content:center"><div style="display:flex;align-items:flex-start"><div id="s01-logo"><img src="assets/logo-noice.svg" alt="noice" style="height:150px;display:block"></div><div id="s01-t" style="margin-left:44px;margin-top:-23.2px;font:700 161.9px/1 'Readex Pro';letter-spacing:-0.02em;white-space:nowrap"><span class="ch" style="display:inline-block">f</span><span class="ch" style="display:inline-block">o</span><span class="ch" style="display:inline-block">r</span><span class="ch" style="display:inline-block">&nbsp;</span><span class="ch" style="display:inline-block">m</span><span class="ch" style="display:inline-block">u</span><span class="ch" style="display:inline-block">s</span><span class="ch" style="display:inline-block">i</span><span class="ch" style="display:inline-block">c</span><span class="ch" style="display:inline-block">i</span><span class="ch" style="display:inline-block">a</span><span class="ch" style="display:inline-block">n</span><span class="ch" style="display:inline-block">s</span></div></div></div><div id="s01-bar" class="rig" style="left:930px;top:760px;width:60px;height:10px;border-radius:5px;background:#FAD810"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 4.0;
+tl.to("#s01-in", { opacity: 0, y: -60, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s01-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s01-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s01-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+
+tl.fromTo("#s01-logo", { opacity: 0, x: -40, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.8, ease: "power3.out" }, 0.2);
+tl.fromTo("#s01-t .ch", { opacity: 0, y: 50, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power3.out", stagger: 0.035 }, 0.55);
+tl.fromTo("#s01-bar", { scaleX: 0, opacity: 1 }, { scaleX: 4, duration: 0.8, ease: "power3.inOut" }, 1.3);
+
+
+window.__timelines["s01"] = tl;
+  </script>
+</template>

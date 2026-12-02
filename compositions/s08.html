@@ -1,0 +1,387 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s08-in" class="in">
+      <div id="s08-head" class="head"><span class="word"><span class="hl"></span><span class="ch">O</span><span class="ch">n</span><span class="ch">e</span></span><span class="word"><span class="hl"></span><span class="ch">t</span><span class="ch">a</span><span class="ch">p</span></span><span class="word"><span class="ch">t</span><span class="ch">o</span></span><span class="word"><span class="ch">b</span><span class="ch">u</span><span class="ch">y</span><span class="ch">.</span></span><span class="word"><span class="ch">P</span><span class="ch">a</span><span class="ch">y</span></span><span class="word"><span class="hl"></span><span class="ch">t</span><span class="ch">h</span><span class="ch">e</span><span class="ch">i</span><span class="ch">r</span></span><span class="word"><span class="hl"></span><span class="ch">w</span><span class="ch">a</span><span class="ch">y</span><span class="ch">.</span></span></div>
+      <div id="s08-drift" class="drift">
+<div id="s08-stage"><div id="s08-sheet" class="rig" style="left:170.0px;top:296.0px;width:860.0px;height:688.0px"><div class="cmp" style="width:1000px;height:800px;zoom:0.86"><div
+          data-pencil-id="S6ozqv"
+          data-pencil-name="Buka Konten purchase modal"
+          style="align-items: flex-start; background-color: #202020; border-radius: 12px; box-sizing: border-box; display: flex; flex-direction: row; gap: 24px; height: 800px; justify-content: flex-start; left: 140px; overflow: hidden; padding: 28px; position: absolute; top: 120px; width: 1000px; z-index: 0"
+        >
+          <div
+            data-pencil-id="SDBU3"
+            data-pencil-name="Purchase illustration from supplied reference"
+            style="align-items: flex-start; background-image: url('assets/purchase-modal-illustration.png'); background-position: center; background-repeat: no-repeat; background-size: cover; border-radius: 20px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 100%; justify-content: flex-start; overflow: hidden; width: 460px"
+          ></div>
+          <div
+            data-pencil-id="SwSvu"
+            data-pencil-name="Purchase details"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 24px; height: 100%; justify-content: flex-start"
+          >
+            <div
+              data-pencil-id="HBbWP"
+              data-pencil-name="Purchase header"
+              style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; width: 100%"
+            >
+              <div
+                data-pencil-id="NiGuF"
+                data-pencil-name="Purchase modal title"
+                style='box-sizing: border-box; color: #FFFFFF; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 28px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left'
+              >
+                Buka Konten
+              </div>
+              <div
+                data-pencil-id="Kbpdn"
+                data-pencil-name="Current coin balance"
+                style="align-items: center; background-color: #292929; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 8px; height: fit-content; justify-content: flex-start; padding: 6px 10px; width: fit-content"
+              >
+                <svg
+                  data-pencil-id="iUt5O"
+                  data-pencil-name="Coin balance icon"
+                  viewBox="0 0 16 16"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="coins"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 16px; overflow: visible; width: 16px"
+                >
+                  <path
+                    d="M5.055 .687q-1.117 .047-2.094 .625-.801 .481-1.363 1.235-.559 .75-.782 1.644-.082 .321-.113 .563-.031 .238-.031 .574 0 .574 .109 1.063 .114 .488 .371 1 .192 .386 .407 .683 .218 .293 .539 .614 .879 .847 2.062 1.167 .481 .114 1.024 .145 1.312 .047 2.464-.609 1.106-.637 1.743-1.743 .656-1.152 .609-2.464-.031-.801-.305-1.489-.289-.785-.855-1.429-.567-.649-1.305-1.051-1.137-.606-2.48-.528zM5.887 2.047q.914 .16 1.625 .777 .711 .617 .992 1.496 .281 .879 .07 1.778-.207 .894-.879 1.566-.687 .719-1.711 .945-.207 .032-.562 .047-.352 .016-.559-.031-.367-.051-.672-.16-.863-.32-1.441-1.031-.574-.715-.719-1.61-.015-.16-.015-.488 0-.328 .015-.488 .176-1.086 .946-1.871 .863-.848 2.128-.961 .11-.016 .372 0 .265 .015 .41 .031zM4.434 3.375q-.114 .051-.219 .148-.102 .094-.145 .184-.039 .086-.047 .133-.007 .047-.007 .16 0 .176 .047 .289 .082 .145 .242 .258 .16 .109 .304 .109h.047v1.008q0 1.008 .032 1.121 .046 .27 .269 .422 .227 .152 .484 .105 .125-.015 .204-.054 .082-.043 .16-.129 .082-.09 .133-.184l.046-.113v-3.008l-.046-.113q-.051-.094-.157-.188-.101-.097-.215-.148-.078-.016-.168-.023-.085-.008-.398-.008-.312 0-.41 .008-.094 .007-.156 .023zM11.938 6.258q-.305 .062-.457 .336-.153 .269-.04 .558 .047 .114 .133 .211 .09 .094 .188 .141 .558 .258 .703 .351 .558 .368 .941 .922 .387 .551 .516 1.192 .223 1.121-.258 2.144-.367 .766-1.047 1.246-.679 .481-1.496 .602-.816 .117-1.617-.168-.672-.258-1.176-.762-.504-.504-.793-1.207-.094-.238-.254-.359-.16-.121-.371-.121-.207 0-.367 .097-.16 .094-.242 .262-.078 .168-.078 .297 0 .129 .097 .367 .352 .879 1.055 1.586 .785 .781 1.793 1.117 .398 .145 .742 .203 .348 .055 .762 .055 .93 0 1.785-.359 .856-.36 1.496-1.016 1.055-1.043 1.328-2.578 .032-.238 .032-.742 0-.504-.047-.746-.129-.703-.418-1.278-.383-.769-1.008-1.351-.625-.586-1.426-.922-.094-.031-.215-.063-.121-.035-.152-.035zM11.023 8.609q-.16 .016-.304 .137-.145 .117-.199 .27-.055 .152-.024 .351 .031 .199 .129 .313l.047 .047-.75 .738q-.738 .75-.77 .816-.144 .239-.058 .52 .09 .277 .332 .39 .125 .082 .293 .082 .168 0 .312-.082 .082-.031 1.114-1.062 1.031-1.031 1.062-1.113 .066-.145 .066-.305 0-.16-.082-.305-.031-.078-.335-.383-.305-.304-.458-.375-.152-.074-.375-.039z"
+                    fill="#efb83f"
+                  />
+                </svg>
+                <div
+                  data-pencil-id="nCubx"
+                  data-pencil-name="Coin balance"
+                  style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  0
+                </div>
+              </div>
+              <div
+                data-pencil-id="FvMS1"
+                data-pencil-name="Close purchase modal"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 36px; justify-content: center; width: 36px"
+              >
+                <svg
+                  data-pencil-id="sFQie"
+                  data-pencil-name="Close purchase icon"
+                  viewBox="0 0 24 24"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="x"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+                >
+                  <path
+                    d="M5.736 5.039q-.433 .147-.65 .527-.07 .147-.07 .434 0 .287 .07 .434 .076 .14 2.783 2.853l2.713 2.713-2.713 2.713q-2.707 2.713-2.783 2.859-.07 .141-.07 .405 0 .263 .058 .41 .065 .14 .229 .31 .17 .164 .31 .229 .147 .058 .41 .058 .264 0 .405-.07 .146-.076 2.859-2.783l2.713-2.713 2.713 2.713q2.713 2.707 2.853 2.783 .147 .07 .411 .07 .263 0 .404-.058 .146-.065 .31-.229 .17-.17 .229-.31 .064-.147 .064-.41 0-.264-.076-.405-.07-.146-2.777-2.859l-2.713-2.713 2.713-2.713q2.707-2.713 2.777-2.853 .076-.147 .076-.434 0-.287-.07-.434-.17-.287-.48-.457-.1-.047-.17-.07-.071-.023-.264-.023-.193 0-.264 .023-.07 .023-.193 .07-.17 .1-2.853 2.789l-2.69 2.684-4.846-4.822q-.533-.504-.72-.651-.147-.093-.34-.093h-.047q-.24 0-.311 .023z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              data-pencil-id="L7iLW"
+              data-pencil-name="Selected single episode purchase"
+              style="align-items: center; background-color: #333333; border-radius: 6px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; padding: 16px; width: 100%"
+            >
+              <div
+                data-pencil-id="k1GhhU"
+                data-pencil-name="Episode purchase price"
+                style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 10px; height: fit-content; justify-content: flex-start"
+              >
+                <div
+                  data-pencil-id="gCBSQ"
+                  data-pencil-name="Episode purchase option"
+                  style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Buka konten ini
+                </div>
+                <div
+                  data-pencil-id="G6WXz"
+                  data-pencil-name="Coins and rupiah price"
+                  style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 8px; height: fit-content; justify-content: flex-start; width: fit-content"
+                >
+                  <svg
+                    data-pencil-id="Lr1ho"
+                    data-pencil-name="Episode coin price icon"
+                    viewBox="0 0 18 18"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="coins"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 18px; overflow: visible; width: 18px"
+                  >
+                    <path
+                      d="M5.687 .773q-1.257 .053-2.356 .704-.901 .54-1.534 1.388-.628 .844-.879 1.85-.092 .361-.127 .633-.035 .268-.035 .646 0 .646 .123 1.195 .127 .55 .417 1.125 .216 .436 .457 .769 .247 .33 .607 .69 .989 .954 2.32 1.314 .541 .128 1.152 .163 1.476 .053 2.773-.686 1.243-.716 1.959-1.96 .739-1.296 .686-2.772-.035-.901-.343-1.675-.325-.883-.962-1.608-.637-.73-1.468-1.182-1.279-.681-2.79-.594zM6.623 2.303q1.028 .18 1.828 .874 .8 .695 1.116 1.683 .316 .989 .079 2-.233 1.006-.989 1.762-.773 .809-1.925 1.064-.232 .035-.632 .052-.396 .018-.629-.035-.413-.057-.756-.18-.971-.36-1.621-1.16-.646-.804-.809-1.811-.017-.18-.017-.549 0-.369 .017-.549 .198-1.222 1.064-2.105 .971-.954 2.395-1.081 .123-.018 .417 0 .299 .017 .462 .035zM4.988 3.797q-.128 .057-.246 .167-.115 .105-.163 .206-.044 .097-.053 .15-.008 .053-.008 .18 0 .198 .052 .325 .093 .163 .273 .29 .18 .123 .343 .123h.052v1.134q0 1.134 .035 1.261 .053 .304 .304 .475 .255 .171 .545 .119 .14-.018 .228-.062 .092-.048 .18-.145 .093-.101 .15-.207l.052-.127v-3.384l-.052-.127q-.057-.106-.176-.211-.114-.11-.242-.167-.088-.018-.189-.027-.096-.008-.448-.008-.352 0-.461 .008-.106 .009-.176 .027zM13.43 7.04q-.343 .07-.514 .378-.172 .303-.044 .628 .052 .128 .149 .238 .101 .105 .211 .158 .628 .29 .791 .395 .628 .413 1.059 1.038 .435 .619 .58 1.34 .251 1.261-.29 2.412-.413 .862-1.178 1.402-.764 .541-1.683 .677-.918 .132-1.819-.189-.756-.29-1.323-.857-.567-.567-.892-1.358-.105-.268-.286-.404-.18-.136-.417-.136-.233 0-.413 .11-.18 .105-.273 .294-.087 .189-.087 .334 0 .145 .109 .413 .396 .989 1.187 1.784 .883 .879 2.017 1.257 .448 .163 .835 .229 .391 .061 .857 .061 1.046 0 2.008-.404 .963-.404 1.683-1.143 1.187-1.173 1.494-2.9 .036-.268 .036-.835 0-.567-.053-.839-.145-.791-.47-1.437-.431-.866-1.134-1.521-.703-.659-1.604-1.037-.106-.035-.242-.07-.136-.04-.171-.04zM12.401 9.686q-.18 .017-.342 .153-.163 .132-.224 .304-.062 .171-.027 .395 .035 .224 .145 .352l.053 .052-.844 .831q-.83 .844-.866 .918-.162 .268-.065 .585 .101 .312 .373 .439 .141 .093 .33 .093 .189 0 .351-.093 .092-.035 1.253-1.195 1.16-1.16 1.195-1.252 .075-.163 .075-.343 0-.18-.093-.343-.035-.088-.378-.431-.342-.342-.514-.422-.171-.083-.422-.043z"
+                      fill="#efb83f"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="iIiaa"
+                    data-pencil-name="Episode coin amount"
+                    style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 18px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                  >
+                    75 coins
+                  </div>
+                  <div
+                    data-pencil-id="O2fBK"
+                    data-pencil-name="Episode rupiah amount"
+                    style='box-sizing: border-box; color: #D5D5D5; font-family: "Readex Pro", system-ui, sans-serif; font-size: 15px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                  >
+                    (Rp 15.000)
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-id="e7Pzlk"
+                data-pencil-name="Selected purchase radio"
+                style="align-items: center; border-radius: 10px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 20px; justify-content: center; outline-offset: -0.75px; outline: 1.5px solid #FFFFFF; width: 20px"
+              >
+                <div
+                  data-pencil-id="Ohk05"
+                  data-pencil-name="Selected purchase radio dot"
+                  style="background-color: #FFE000; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; height: 8px; width: 8px"
+                ></div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="x6bwQ"
+              data-pencil-name="Purchase benefits"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; width: 100%"
+            >
+              <div
+                data-pencil-id="Z4RSbc"
+                data-pencil-name="Purchase benefits heading"
+                style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Yang kamu dapetin:
+              </div>
+              <div
+                data-pencil-id="CKE30"
+                data-pencil-name="Akses penuh ke live dan replay"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; width: 100%"
+              >
+                <div
+                  data-pencil-id="F6ir4P"
+                  data-pencil-name="Akses episode selamanya icon background"
+                  style="align-items: center; background-color: #363636; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 42px; justify-content: center; width: 42px"
+                >
+                  <svg
+                    data-pencil-id="yzDw5"
+                    data-pencil-name="Nonton live sampai selesai icon"
+                    viewBox="0 0 20 20"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="play"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                  >
+                    <path
+                      d="M5.361 1.719q-.761 .141-1.313 .703-.547 .556-.669 1.299-.039 .219-.039 6.279 0 6.06 .039 6.279 .122 .743 .679 1.299 .761 .781 1.884 .742 .279-.019 .489-.068 .21-.054 .449-.151 .181-.083 5.127-2.969 4.951-2.891 5.195-3.052 .337-.22 .596-.547 .264-.332 .391-.722 .131-.391 .131-.811 0-.42-.122-.82-.278-.762-.937-1.221-.161-.117-5.142-3.018-4.98-2.9-5.161-3.003-.356-.18-.786-.239-.43-.058-.811 .02zM6.162 3.418q.176 .063 5.186 2.993 5.014 2.93 5.083 3.003 .068 .068 .151 .225 .039 .102 .059 .171 .019 .068 .019 .19 0 .122-.019 .19-.02 .069-.059 .171-.083 .157-.166 .24-.078 .078-5.166 3.042-5.088 2.959-5.239 2.998-.152 .039-.293 .019-.459-.102-.64-.478l-.058-.142v-12.08l.058-.142q.142-.298 .459-.415 .322-.122 .625 .015z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-id="d0II4J"
+                  data-pencil-name="Akses penuh ke live dan replay label"
+                  style='box-sizing: border-box; color: #FFFFFF; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 24px; text-align: left'
+                >
+                  Akses penuh ke live dan replay
+                </div>
+              </div>
+              <div
+                data-pencil-id="qkNmN"
+                data-pencil-name="Ikut ngobrol di Live Chat selama live"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; width: 100%"
+              >
+                <div
+                  data-pencil-id="Cl1Ru"
+                  data-pencil-name="Akses episode selamanya icon background"
+                  style="align-items: center; background-color: #363636; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 42px; justify-content: center; width: 42px"
+                >
+                  <svg
+                    data-pencil-id="adQgB"
+                    data-pencil-name="Ikut ngobrol di Live Chat icon"
+                    viewBox="0 0 20 20"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="messages-square"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                  >
+                    <path
+                      d="M3.081 .859q-.42 .039-.84 .24-.42 .2-.722 .522-.44 .459-.621 1.118l-.058 .239v8.184q0 .84 .019 .977 .103 .62 .63 .962 .532 .341 1.133 .18 .2-.063 .327-.141 .132-.078 .41-.318 .201-.2 .821-.82 .678-.664 .888-.859 .21-.201 .313-.245l.137-.058 6.601-.02 .22-.078q.522-.161 .933-.498 .41-.342 .629-.806 .201-.4 .259-.859 .02-.239 0-2.92v-2.681l-.058-.239q-.181-.659-.62-1.098-.64-.699-1.622-.801-.239-.02-4.379-.02-4.141 0-4.4 .039zM12.002 2.578q.278 .142 .42 .42l.059 .142v5.4l-.059 .142q-.161 .317-.503 .459-.078 .019-3.359 .039h-3.301l-.2 .058q-.201 .064-.44 .186-.239 .117-.4 .229-.161 .108-.938 .889l-.781 .757 .02-8.159 .058-.142q.161-.356 .542-.459 .122-.039 4.439-.039l4.301 .019zM16.401 6.719q-.263 .083-.415 .302-.146 .22-.146 .479 0 .342 .239 .581 .122 .117 .249 .171 .132 .049 .352 .078 .219 .029 .337 .083 .122 .049 .229 .161 .112 .108 .176 .244l.059 .142 .019 8.198-.82-.82q-.64-.62-.86-.806-.219-.19-.478-.312-.181-.078-.42-.142l-.244-.058-3.257-.02q-3.281-.02-3.359-.039-.323-.122-.503-.479-.02-.083-.039-.2-.02-.122-.02-.542-.019-.6-.049-.688-.029-.093-.112-.2-.078-.113-.161-.171-.22-.161-.518-.161-.342 0-.581 .239-.181 .161-.22 .371-.039 .21-.019 .81 0 .381 .01 .523 .009 .137 .048 .298 .103 .361 .259 .63 .161 .268 .42 .532 .264 .259 .532 .42 .269 .156 .63 .259l.24 .058 6.562 .02 .117 .058q.122 .064 1.182 1.123 .762 .738 .937 .909 .181 .17 .323 .229 .322 .161 .659 .161 .459 0 .83-.278 .371-.283 .532-.762 .02-.102 .039-.742l.02-7.08q-.02-.996-.039-1.338-.02-.259-.059-.459-.161-.562-.561-1.001-.401-.439-.943-.659-.278-.103-.649-.152-.371-.048-.528 .03z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-id="Z852je"
+                  data-pencil-name="Ikut ngobrol di Live Chat selama live label"
+                  style='box-sizing: border-box; color: #FFFFFF; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 24px; text-align: left'
+                >
+                  Ikut ngobrol di Live Chat selama live
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="jHrTO"
+              data-pencil-name="Purchase terms and FAQ"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: 100%"
+            >
+              <div
+                data-pencil-id="N7poG"
+                data-pencil-name="Purchase information"
+                style='box-sizing: border-box; color: #B9B9B9; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 22px; text-align: left; width: 100%'
+              >
+                Pelajari ketentuan yang berlaku serta jawaban untuk pertanyaan yang sering diajukan.
+              </div>
+              <div
+                data-pencil-id="vPwBx"
+                data-pencil-name="Purchase information links"
+                style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 16px; height: fit-content; justify-content: flex-start; width: fit-content"
+              >
+                <div
+                  data-pencil-id="htACg"
+                  data-pencil-name="Terms and conditions link"
+                  style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Syarat &amp; Ketentuan
+                </div>
+                <div
+                  data-pencil-id="i3MgT"
+                  data-pencil-name="Purchase FAQ link"
+                  style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  FAQ
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="bGcek"
+              data-pencil-name="Purchase flexible spacing"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 0; gap: 0px; justify-content: flex-start; width: 100%"
+            ></div>
+            <div
+              data-pencil-id="PbDR0"
+              data-pencil-name="Purchase total and action"
+              style="align-items: flex-start; border-color: #363636; border-style: solid; border-width: 1px 0px 0px 0px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 14px; height: 152.5px; justify-content: flex-start; margin: -0.5px 0px 0px 0px; padding: 20px 0px 0px 0px; width: 460px"
+            >
+              <div
+                data-pencil-id="iAvfn"
+                data-pencil-name="Purchase total row"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: space-between; width: 100%"
+              >
+                <div
+                  data-pencil-id="WAHd4"
+                  data-pencil-name="Total label"
+                  style='box-sizing: border-box; color: #DDDDDD; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Total
+                </div>
+                <div
+                  data-pencil-id="dKQOG"
+                  data-pencil-name="Total amount"
+                  style='box-sizing: border-box; color: #DDDDDD; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Rp 15.000
+                </div>
+              </div>
+              <div
+                data-pencil-id="tNp94"
+                data-pencil-name="Additional service fees"
+                style='box-sizing: border-box; color: #A3A3A3; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 21px; text-align: left; width: 100%'
+              >
+                Harga belum termasuk biaya layanan lainnya
+              </div>
+              <div
+                data-pencil-id="RZuLt"
+                data-pencil-name="Sign in and unlock content"
+                style="align-items: center; background-color: #FFE000; border-radius: 18px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 64px; justify-content: center; width: 100%"
+              >
+                <div
+                  data-pencil-id="vbz3Q"
+                  data-pencil-name="Sign in and unlock label"
+                  style='box-sizing: border-box; color: #000000; font-family: "Readex Pro", system-ui, sans-serif; font-size: 20px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Buka Konten
+                </div>
+              </div>
+            </div>
+          </div>
+        </div></div></div></div><div id="s08-pay" class="rig" style="left:1080px;top:300px;width:740px"><div style="font:700 30px 'Readex Pro';margin-bottom:18px">Pay their way</div><div style="display:flex;gap:25px;margin-bottom:24px"><div class="pt" style="width:230px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><img src="assets/pay/gopay.svg" style="max-height:40px;max-width:180px"></div><div class="pt" style="width:230px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><img src="assets/pay/qris.png" style="max-height:46px;max-width:180px"></div><div class="pt" style="width:230px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><img src="assets/pay/ovo.png" style="max-height:66px;max-width:180px"></div></div><div style="display:flex;gap:25px;margin-bottom:24px"><div class="pt" style="width:230px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><div style="font:700 30px Inter,sans-serif;color:#EE4D2D;letter-spacing:-0.01em">ShopeePay</div></div><div class="pt" style="width:474px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><img src="assets/pay/visa.png" style="max-height:34px;max-width:180px"><div style="width:16px"></div><img src="assets/pay/mastercard.png" style="max-height:52px;max-width:180px"></div></div><div style="font:600 22px 'Readex Pro';opacity:0.6;margin:6px 0 12px">Virtual Account</div><div class="pt" style="width:740px;height:96px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(18,18,18,0.10)"><img src="assets/pay/bni.png" style="max-height:30px;max-width:180px"><div style="width:14px"></div><img src="assets/pay/bri.png" style="max-height:30px;max-width:180px"><div style="width:14px"></div><img src="assets/pay/mandiri.png" style="max-height:30px;max-width:180px"><div style="width:14px"></div><img src="assets/pay/permata.png" style="max-height:30px;max-width:180px"><div style="width:14px"></div><img src="assets/pay/cimb.png" style="max-height:30px;max-width:180px"><div style="width:14px"></div></div></div><div id="s08-rip" class="ripple"></div><div id="s08-cur" class="cursor"><svg width="44" height="50" viewBox="0 0 34 38"><path d="M3 3 L3 29 L10 22 L15 33 L19.5 31 L14.5 20.5 L24.5 20.5 Z" fill="#FFFFFF" stroke="#000" stroke-width="2" stroke-linejoin="round"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 8.0;
+tl.fromTo("#s08-in", { opacity: 0, x: 110, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.75, ease: "power3.out" }, 0);
+tl.to("#s08-in", { opacity: 0, x: -110, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s08-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s08-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s08-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+
+tl.fromTo("#s08-sheet", { opacity: 0, y: 600, rotation: -4 }, { opacity: 1, y: 0, rotation: 0, duration: 0.9, ease: "back.out(1.2)" }, 0.3);
+tl.fromTo("#s08-pay > div", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.3);
+tl.fromTo("#s08-pay .pt", { opacity: 0, y: 40, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.8)", stagger: 0.12 }, 2.4);
+moveCur("#s08-cur", 1500, 1080, 808, 934, 5.2, 0.9);
+click("#s08-cur", "#s08-rip", 812, 938, 6.3);
+press(P("#s08-stage", "RZuLt"), 6.3);
+tl.to("#s08-cur", { opacity: 0, duration: 0.3 }, 7.0);
+
+headIn(0.25);
+window.__timelines["s08"] = tl;
+  </script>
+</template>

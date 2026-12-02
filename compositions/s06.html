@@ -1,0 +1,1795 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s06-in" class="in">
+      <div id="s06-head" class="head"><span class="word"><span class="ch">F</span><span class="ch">a</span><span class="ch">n</span><span class="ch">s</span></span><span class="word"><span class="ch">w</span><span class="ch">a</span><span class="ch">t</span><span class="ch">c</span><span class="ch">h</span></span><span class="word"><span class="ch">o</span><span class="ch">n</span></span><span class="word"><span class="hl"></span><span class="ch">l</span><span class="ch">a</span><span class="ch">p</span><span class="ch">t</span><span class="ch">o</span><span class="ch">p</span></span><span class="word"><span class="ch">o</span><span class="ch">r</span></span><span class="word"><span class="hl"></span><span class="ch">p</span><span class="ch">h</span><span class="ch">o</span><span class="ch">n</span><span class="ch">e</span><span class="ch">.</span></span></div>
+      <div id="s06-drift" class="drift">
+<div id="s06-lap" class="rig" style="left:150px;top:290px;width:1060px;height:650px"><div style="position:absolute;left:60px;top:0;width:940px;height:600px;border-radius:22px;background:#111;border:4px solid #2a2a2a;box-sizing:border-box;overflow:hidden;box-shadow:0 40px 90px rgba(18,18,18,0.25)"><div style="position:absolute;left:10px;top:10px;width:1280px;height:1084px;zoom:0.67"><div id="s4-screen"
+      data-pencil-id="pkJ5W"
+      data-pencil-name="41 — Monetized content — unlocked"
+      style="align-items: flex-start; background-color: #111111; box-sizing: border-box; display: flex; flex-direction: row; gap: 0px; height: fit-content; justify-content: flex-start; overflow: hidden; width: 1280px"
+    >
+      <div
+        data-pencil-id="WwyXs"
+        data-pencil-name="Right Container"
+        style="align-items: flex-start; background-color: #111111; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 0px; height: fit-content; justify-content: flex-start"
+      >
+        <div
+          data-pencil-id="qSSy9"
+          data-pencil-name="container"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 24px; height: fit-content; justify-content: flex-start; padding: 20px; width: 100%"
+        >
+          <div
+            data-pencil-id="ixHLQ"
+            data-pencil-name="main"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 24px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="AumJt"
+              data-pencil-name="left"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 24px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="BQJ8X"
+                data-pencil-name="Live video player"
+                style="align-items: center; background-color: #10151C; border-radius: 4px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 515px; justify-content: flex-end; overflow: hidden; position: relative; width: 100%"
+              >
+                <div
+                  data-pencil-id="WAERi"
+                  data-pencil-name="Fictional artist — live concert on stage"
+                  style="background-image: url('assets/still-60.jpg'); background-position: center; background-repeat: no-repeat; background-size: cover; box-sizing: border-box; height: 515px; left: 0px; position: absolute; top: 0px; width: 916px; z-index: 0"
+                ><video id="s06-v1" class="clip vid" src="assets/got.mp4" data-start="0" data-duration="7.0" data-media-start="115.00" data-track-index="0" muted playsinline style=""></video></div>
+                <div
+                  data-pencil-id="Tjttc"
+                  data-pencil-name="Translucent playback overlay"
+                  style="align-items: flex-start; background-image: linear-gradient(0deg, #000000D9 0%, #00000000 100%); background-repeat: no-repeat; background-size: 100% 100%; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; padding: 12px 16px; position: relative; width: 100%; z-index: 1"
+                >
+                  <div
+                    data-pencil-id="IuLZZ"
+                    data-pencil-name="Thin live broadcast indicator"
+                    style="align-items: flex-start; border-radius: 2px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 3px; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="WH3k3"
+                      data-pencil-name="Active Indicator"
+                      style="background-color: #F04452; border-radius: 2px; box-sizing: border-box; flex: 1 1 0; height: 3px"
+                    ></div>
+                  </div>
+                  <div
+                    data-pencil-id="T0Dxvu"
+                    data-pencil-name="Video playback controls"
+                    style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 16px; height: 48px; justify-content: space-between; overflow: hidden; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="X6OEm8"
+                      data-pencil-name="Left"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 0; gap: 12px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="YFVdM"
+                        data-pencil-name="Pause live video"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: 48px; justify-content: center; padding: 10px; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="M70Dy"
+                          data-pencil-name="Pause playback"
+                          viewBox="0 0 24 24"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="pause"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+                        >
+                          <path
+                            d="M5.52 2.062q-.481 .1-.915 .528-.21 .217-.333 .398-.118 .182-.194 .469l-.07 .217v16.652l.07 .217q.076 .287 .194 .469 .123 .181 .333 .398 .411 .404 .915 .528 .216 .046 1.98 .046 1.764 0 1.981-.046 .503-.124 .914-.528 .211-.217 .328-.398 .123-.182 .199-.469l.07-.217v-16.652l-.07-.217q-.076-.287-.199-.469-.117-.181-.328-.398-.434-.428-.938-.528-.217-.046-1.969-.046-1.752 0-1.968 .046zM14.52 2.062q-.481 .1-.914 .528-.211 .217-.334 .398-.118 .182-.194 .469l-.07 .217v16.652l.07 .217q.076 .287 .194 .469 .123 .181 .334 .398 .41 .404 .914 .528 .216 .046 1.98 .046 1.764 0 1.981-.046 .503-.124 .914-.528 .211-.217 .328-.398 .123-.182 .199-.469l.07-.217v-16.652l-.07-.217q-.076-.287-.199-.469-.117-.181-.328-.398-.434-.428-.938-.528-.217-.046-1.969-.046-1.752 0-1.968 .046zM9 12v8.016h-3v-16.032h3zM18 12v8.016h-3v-16.032h3z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="aZ8o3"
+                        data-pencil-name="sound-control"
+                        style="background-color: #FFFFFF00; border-radius: 24px; box-sizing: border-box; flex-shrink: 0; height: 48px; position: relative; width: 48px"
+                      >
+                        <div
+                          data-pencil-id="GxKjc"
+                          data-pencil-name="Volume"
+                          style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; gap: 0px; height: 48px; justify-content: center; left: 0px; padding: 6px; position: absolute; top: 0px; width: 48px; z-index: 0"
+                        >
+                          <div
+                            data-pencil-id="mqk3B"
+                            data-pencil-name="Volume/middle/hover"
+                            style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: hidden; position: relative; width: 20px"
+                          >
+                            <svg
+                              data-pencil-id="T37mQ"
+                              data-pencil-name="Vector"
+                              viewBox="0 0 20 20"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              style="box-sizing: border-box; height: 20px; left: 0px; overflow: visible; position: absolute; top: 0px; width: 20px; z-index: 0"
+                            ></svg>
+                            <svg
+                              data-pencil-id="N6FBvr"
+                              data-pencil-name="Vector"
+                              viewBox="0 0 14 16"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              style="box-sizing: border-box; height: 16px; left: 3px; overflow: visible; position: absolute; top: 2px; width: 14px; z-index: 1"
+                            >
+                              <path
+                                d="M0 5v6h4.148l5.185 5v-16l-5.185 5zM14 8c0-1.77-1.058-3.29-2.593-4.03v8.05c1.535-.73 2.593-2.25 2.593-4.02z"
+                                fill="#ffffff"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="GUsx8"
+                        data-pencil-name="Live broadcast badge"
+                        style="align-items: center; background-color: #D92D3A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 36px; justify-content: center; padding: 8px 16px; width: fit-content"
+                      >
+                        <div
+                          data-pencil-id="UceS0"
+                          data-pencil-name="Live status dot"
+                          style="background-color: #FFFFFF; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; height: 6px; width: 6px"
+                        ></div>
+                        <div
+                          data-pencil-id="woVpS"
+                          data-pencil-name="Live broadcast indicator"
+                          style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 700; letter-spacing: 0.5px; line-height: 15px; text-align: center; white-space: nowrap'
+                        >
+                          LIVE
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="U3yfCM"
+                      data-pencil-name="Player display controls"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-end; width: fit-content"
+                    >
+                      <div
+                        data-pencil-id="i2oAvR"
+                        data-pencil-name="Video quality settings"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="MuxbY"
+                          data-pencil-name="Video settings"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="settings"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M10.694 .945q-.048 .022-.242 .043-.51 .092-1.004 .376-.494 .285-.801 .682-.311 .376-.456 .731-.14 .349-.247 .897-.048 .284-.113 .451-.064 .166-.209 .311-.14 .14-.328 .242-.188 .097-.387 .14-.306 .043-.768-.134-.311-.129-.532-.172-.214-.049-.569-.049-.44-.021-.704 .049-.859 .172-1.477 .757-.612 .585-.854 1.391-.241 .8-.021 1.633 .263 .967 1.144 1.67 .285 .247 .414 .478 .134 .231 .134 .559 0 .328-.134 .559-.129 .231-.414 .478-.639 .505-.924 1.095-.333 .661-.333 1.375 0 .715 .333 1.375 .306 .597 .833 1.015 .531 .419 1.165 .57 .946 .242 1.982-.177 .398-.151 .747-.097 .354 .054 .65 .333 .295 .274 .365 .779 .086 .591 .328 1.079 .354 .725 1.058 1.177 .703 .451 1.514 .494 .972 .043 1.794-.473 .827-.516 1.198-1.418 .134-.354 .199-.806 .07-.451 .263-.692 .199-.242 .462-.376 .489-.221 1.079 0 .355 .155 .618 .214 .263 .054 .591 .054 .51 0 .972-.156 .682-.22 1.187-.725 .725-.703 .876-1.67 .155-.972-.285-1.875-.285-.59-.902-1.074-.307-.242-.441-.483-.129-.247-.129-.575 0-.328 .129-.559 .134-.231 .419-.478 .484-.37 .752-.811 .462-.682 .505-1.482 .043-.806-.322-1.531-.36-.725-1.032-1.176-.671-.451-1.439-.5-.397-.043-.752 .016-.349 .054-.768 .231-.328 .129-.559 .129-.231 0-.499-.129-.263-.134-.462-.376-.193-.241-.263-.692-.065-.452-.199-.806-.285-.682-.87-1.176-.58-.495-1.327-.65-.134-.043-.499-.065-.36-.021-.446 0zM11.483 2.884q.242 .108 .419 .285 .178 .177 .242 .397 .043 .108 .086 .414 .177 1.058 .881 1.762 .575 .596 1.386 .816 .198 .065 .317 .075 .123 .011 .456 .011 .392 0 .623-.043 .231-.043 .607-.199 .328-.134 .58-.134 .258 0 .543 .156 .129 .064 .295 .22 .167 .156 .231 .285 .134 .263 .134 .564 0 .295-.134 .558-.064 .156-.156 .258-.086 .097-.284 .247-1.209 .972-1.209 2.444 0 1.472 1.209 2.444 .241 .199 .359 .365 .124 .161 .172 .381 .108 .484-.091 .881-.064 .129-.231 .296-.166 .166-.295 .231-.307 .134-.554 .134-.241 0-.607-.145-.359-.145-.633-.199-.274-.054-.65-.032-.661 .021-1.187 .263-.725 .355-1.177 .962-.451 .601-.585 1.418-.043 .327-.086 .435-.064 .22-.242 .397-.177 .177-.397 .285-.129 .07-.21 .08-.075 .011-.295 .011-.22 0-.301-.011-.075-.01-.182-.08-.484-.22-.661-.656-.043-.112-.086-.375-.091-.575-.268-.946-.285-.639-.812-1.079-.526-.441-1.187-.618-.198-.065-.322-.075-.118-.011-.451-.011-.392 0-.623 .043-.231 .043-.607 .199-.328 .134-.585 .134-.253 0-.538-.134-.128-.065-.295-.231-.166-.167-.231-.296-.199-.397-.091-.881 .048-.22 .166-.381 .124-.166 .366-.365 .945-.752 1.165-1.896 .043-.194 .043-.548 0-.354-.043-.548-.22-1.122-1.144-1.896-.22-.15-.312-.247-.085-.102-.15-.258-.177-.37-.113-.746 .07-.376 .333-.661 .263-.285 .661-.354 .199-.022 .371 .005 .177 .021 .44 .129 .354 .134 .639 .188 .285 .054 .655 .032 .376-.021 .64-.075 .268-.059 .596-.231 .483-.242 .859-.618 .661-.682 .838-1.719 .043-.327 .086-.461 .064-.172 .231-.36 .166-.188 .328-.264 .166-.08 .284-.112 .124-.033 .323-.022 .198 .011 .273 .022 .081 .01 .21 .08zM10.431 7.391q-1.413 .241-2.267 1.299-.29 .35-.456 .704-.162 .355-.296 .816-.043 .172-.054 .307-.01 .129-.01 .483 0 .44 .043 .682 .043 .242 .177 .596 .263 .747 .832 1.322 .575 .569 1.322 .832 .354 .134 .596 .177 .242 .043 .682 .043 .44 0 .682-.043 .242-.043 .596-.177 .747-.263 1.316-.832 .575-.575 .838-1.322 .134-.354 .177-.596 .043-.242 .043-.682 0-.44-.043-.682-.043-.242-.177-.596-.327-.876-1.047-1.493-.715-.618-1.638-.817-.221-.043-.672-.054-.451-.01-.644 .033zM11.462 9.217q.44 .113 .822 .499 .386 .382 .499 .822 .043 .199 .043 .462 0 .263-.043 .44-.113 .462-.478 .838-.36 .371-.843 .505-.177 .043-.462 .043-.285 0-.462-.043-.483-.134-.849-.505-.359-.376-.472-.838-.043-.177-.043-.44 0-.263 .043-.462 .091-.354 .354-.682 .264-.328 .639-.505 .548-.285 1.252-.134z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="PGhfW"
+                        data-pencil-name="Mini player control"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="hLjHM"
+                          data-pencil-name="Mini player icon"
+                          viewBox="0 0 24 24"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="picture-in-picture-2"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+                        >
+                          <path
+                            d="M3.527 3.047q-.791 .123-1.429 .639-.633 .515-.92 1.283l-.024 .07q-.076 .217-.099 .434-.047 .31-.047 1.248v4.078q-.024 5.209 .023 5.496 .047 .551 .287 1.031 .317 .651 .903 1.084 .586 .428 1.283 .551 .217 .023 2.449 .023h1.969q.31 0 .428-.046 .363-.147 .556-.504 .071-.17 .071-.434 0-.264-.071-.434-.17-.31-.504-.48-.099-.047-.41-.047l-3.89-.047q-.358-.023-.481-.07-.117-.053-.299-.205-.176-.158-.228-.322l-.071-.147v-10.512l.071-.17q.076-.14 .228-.281 .158-.146 .299-.205 .147-.064 1.131-.064h12.791q1.295 0 1.658 .046 .24 0 .334 .1l.047 .047q.147 .094 .217 .217l.023 .023q.1 .117 .123 .24 .024 .118 .047 .504l.024 3.094 .07 .147q.076 .117 .217 .263 .146 .141 .275 .217 .135 .07 .422 .07 .287 0 .416-.07 .135-.076 .276-.217 .146-.146 .222-.263l.07-.147v-3.334q0-.363-.046-.504-.17-.89-.762-1.512-.586-.626-1.471-.867l-.24-.047-7.852-.023q-7.845 0-8.086 .047zM13.606 12.023q-.838 .123-1.5 .663-.657 .539-.92 1.306-.147 .358-.159 .709-.011 .346-.011 1.934l.023 1.676q0 .287 .047 .433 .17 .504 .363 .815 .194 .31 .504 .627 .504 .503 1.295 .72l.264 .071 3.334 .023q3.34 0 3.58-.023 .814-.123 1.459-.651 .65-.527 .937-1.295 .123-.357 .147-.691 .023-.34 .023-1.84 0-1.5-.023-1.834-.024-.34-.147-.697-.31-.791-.961-1.307-.644-.516-1.459-.639-.216-.023-3.398-.023-3.182 0-3.398 .023zM20.35 14.063q.363 .146 .556 .503l.071 .17v3.528l-.071 .17q-.193 .357-.556 .504-.117 .046-.551 .046h-2.807-2.806q-.434 0-.569-.058-.129-.065-.287-.194-.152-.134-.228-.287-.071-.158-.094-.504-.024-.351 0-1.576v-1.318q.023-.287 .047-.381 .17-.434 .603-.603 .094-.024 .598-.047h2.736 2.807q.434 0 .551 .047z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="l3oZgE"
+                        data-pencil-name="Cinematic View button"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="lcEKY"
+                          data-pencil-name="Cinematic View icon"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="rectangle-horizontal"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M3.105 4.641q-.881 .198-1.467 .848-.58 .65-.693 1.552-.043 .242-.043 3.959 0 3.717 .043 3.959 .043 .483 .264 .923 .241 .511 .692 .887 .452 .37 1.026 .547l.242 .086h15.662l.242-.086q.816-.247 1.353-.88 .537-.64 .629-1.477 .043-.242 .043-3.959 0-3.717-.043-3.959-.113-.902-.709-1.563-.591-.66-1.472-.837-.172-.043-1.273-.043h-6.622-6.559q-1.144 .021-1.315 .043zM18.482 6.445q.483 .065 .682 .505l.065 .156v7.788l-.065 .156q-.07 .129-.182 .252-.108 .118-.221 .178-.107 .053-.274 .085-.161 .033-7.487 .033-7.326 0-7.493-.033-.161-.032-.274-.085-.107-.06-.22-.178-.107-.123-.177-.252l-.065-.156v-7.788l.065-.156q.091-.199 .263-.338 .177-.145 .365-.177 .188-.033 7.515-.033 7.326 0 7.503 .043z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="kXRQd"
+                        data-pencil-name="Fullscreen control"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="Bnvmp"
+                          data-pencil-name="Fullscreen"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="maximize"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M4.093 1.891q-.682 .112-1.225 .553-.537 .44-.8 1.053l-.022 .069q-.134 .307-.166 .548-.032 .242-.032 1.429v1.762q0 .241 .043 .349 .134 .333 .462 .51 .155 .065 .386 .075 .231 .011 .371-.053 .145-.07 .274-.199 .134-.134 .204-.263l.064-.156 .022-3.191 .064-.155q.156-.328 .484-.484l.155-.064 3.191-.022 .156-.064q.129-.07 .257-.199 .135-.134 .199-.274 .07-.145 .059-.376-.01-.231-.08-.37-.065-.145-.21-.274-.139-.135-.274-.188-.129-.059-.37-.059h-1.408q-1.627 0-1.804 .043zM14.346 1.891q-.156 .069-.301 .204-.139 .129-.209 .274-.064 .139-.075 .37-.011 .231 .054 .376 .069 .14 .198 .274 .135 .129 .263 .199l.156 .064 3.191 .022 .155 .064q.328 .156 .484 .484l.064 .155 .022 3.191 .064 .156q.07 .129 .199 .263 .134 .129 .274 .199 .145 .064 .376 .053 .231-.01 .387-.075 .327-.177 .461-.51 .043-.108 .043-.349v-1.52l-.021-1.494q0-.263-.043-.397-.397-1.278-1.542-1.805-.22-.107-.44-.177-.156-.043-.408-.054-.253-.01-1.504-.01h-1.499q-.263 0-.349 .043zM2.508 13.793q-.198 .043-.365 .199-.161 .155-.252 .354-.043 .108-.043 .349v1.52l.021 1.494q0 .263 .043 .397 .462 1.52 1.982 1.982 .134 .043 .398 .043l1.493 .021h1.52q.241 0 .349-.043 .333-.134 .51-.462 .065-.155 .065-.397 0-.156-.011-.22-.011-.065-.054-.177-.07-.129-.215-.258-.139-.135-.274-.188-.129-.059-.349-.059h-1.278q-1.472 0-1.628-.043-.461-.092-.682-.527l-.064-.155-.022-3.191-.064-.156q-.07-.129-.193-.247-.119-.123-.253-.188-.129-.07-.317-.08-.182-.011-.317 .032zM19.008 13.793q-.198 .043-.354 .177-.151 .135-.242 .306-.043 .113-.043 .333l-.043 3.014-.064 .155q-.22 .435-.682 .527-.156 .043-1.628 .043h-1.278q-.22 0-.355 .059-.129 .053-.274 .188-.139 .129-.209 .258-.043 .112-.054 .177-.01 .064-.01 .22 0 .242 .064 .397 .177 .328 .51 .462 .108 .043 .349 .043h1.52l1.494-.021q.263 0 .397-.043 1.52-.462 1.982-1.982 .043-.134 .043-.397l.021-1.494v-1.52q0-.241-.043-.349-.134-.333-.456-.494-.317-.166-.645-.059z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-id="a6dAsf"
+                  data-pencil-name="Live viewers"
+                  style="align-items: center; background-color: #00000080; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; gap: 6px; height: 36px; justify-content: center; left: 16px; padding: 8px 10px; position: absolute; top: 16px; width: fit-content; z-index: 2"
+                >
+                  <svg
+                    data-pencil-id="WGHbB"
+                    data-pencil-name="Viewer count icon"
+                    viewBox="0 0 14 14"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="eye"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 14px; overflow: visible; width: 14px"
+                  >
+                    <path
+                      d="M6.679 2.352q-1.234 .041-2.389 .54-1.152 .495-2.051 1.377-.95 .926-1.47 2.058-.109 .253-.147 .379-.034 .127-.034 .294 0 .167 .034 .287 .038 .12 .133 .356 .38 .827 .974 1.541 .595 .714 1.337 1.248 1.456 1.005 3.291 1.203 .209 .027 .643 .027 .434 0 .629-.027 1.206-.127 2.249-.602 1.042-.478 1.883-1.288 .964-.94 1.484-2.102 .095-.236 .13-.356 .037-.12 .037-.287 0-.167-.037-.287-.035-.12-.13-.356-.366-.786-.933-1.483-.564-.701-1.279-1.22-.841-.615-1.828-.95-.988-.339-2.024-.366-.208 0-.502 .014zM7.673 3.541q1.47 .167 2.673 1.053 1.203 .882 1.819 2.225l.085 .181-.085 .195q-.629 1.347-1.832 2.222-1.204 .875-2.731 1.056-.182 .013-.602 .013-.42 0-.602-.013-1.107-.127-2.054-.622-.943-.499-1.657-1.327-.517-.615-.852-1.343l-.085-.181 .085-.181q.435-.954 1.19-1.695 .755-.742 1.75-1.163 .909-.393 1.945-.447 .14-.014 .461 0 .321 .013 .492 .027zM6.638 4.703q-.899 .154-1.443 .827-.184 .222-.29 .448-.103 .226-.188 .52-.028 .109-.034 .194-.007 .082-.007 .308 0 .28 .027 .434 .027 .154 .113 .379 .167 .476 .53 .841 .365 .363 .841 .53 .225 .086 .379 .113 .154 .027 .434 .027 .28 0 .434-.027 .154-.027 .38-.113 .475-.167 .837-.53 .366-.365 .533-.841 .086-.225 .113-.379 .027-.154 .027-.434 0-.28-.027-.434-.027-.154-.113-.379-.208-.558-.666-.951-.455-.393-1.043-.519-.14-.028-.427-.034-.287-.007-.41 .02zM7.294 5.865q.28 .072 .523 .318 .246 .243 .318 .523 .027 .127 .027 .294 0 .167-.027 .28-.072 .294-.304 .533-.229 .236-.537 .322-.113 .027-.294 .027-.181 0-.294-.027-.308-.086-.54-.322-.229-.239-.301-.533-.027-.113-.027-.28 0-.167 .027-.294 .058-.226 .226-.434 .167-.209 .407-.321 .348-.181 .796-.086z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="ODn84"
+                    data-pencil-name="Current users count"
+                    style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 15px; text-align: left; white-space: nowrap'
+                  >
+                    1,3 rb menonton
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-id="KLFEZ"
+                data-pencil-name="section-content"
+                style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 32px; height: fit-content; justify-content: flex-start; width: 100%"
+              >
+                <div
+                  data-pencil-id="TYL9a"
+                  data-pencil-name="Event details and creators"
+                  style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 24px; height: fit-content; justify-content: flex-start"
+                >
+                  <div
+                    data-pencil-id="Jl8O4"
+                    data-pencil-name="Event title and live metadata"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 20px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="r8HtTq"
+                      data-pencil-name="header-content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 12px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="JYSxZ"
+                        data-pencil-name="Purchased status — Sudah Dibeli"
+                        style="align-items: center; background-color: #00000000; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: 24px; justify-content: flex-start; width: fit-content"
+                      >
+                        <div
+                          data-pencil-id="D1Q0ge"
+                          data-pencil-name="Purchased status check"
+                          style="align-items: center; background-color: #83D575; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 24px; justify-content: center; width: 24px"
+                        >
+                          <svg
+                            data-pencil-id="De5ME"
+                            data-pencil-name="Purchased checkmark"
+                            viewBox="0 0 18 18"
+                            preserveAspectRatio="xMidYMid meet"
+                            data-icon-name="check"
+                            data-icon-set="lucide"
+                            xmlns="http://www.w3.org/2000/svg"
+                            style="box-sizing: border-box; flex-shrink: 0; height: 18px; overflow: visible; width: 18px"
+                          >
+                            <path
+                              d="M14.761 3.797q-.092 .017-.167 .075-.07 .052-3.955 3.941l-3.889 3.868-1.657-1.657q-1.656-1.652-1.775-1.705-.114-.057-.286-.057-.171 0-.299 .048-.123 .044-.241 .145-.115 .097-.172 .22-.035 .092-.044 .145-.008 .053-.008 .18v.053q-.018 .145 .052 .255 .093 .14 .471 .518 .25 .273 1.243 1.261l1.925 1.908q.36 .342 .501 .435 .092 .07 .237 .052l.123 .018q.093 0 .181-.035 .109-.092 .413-.369 .307-.282 1.028-.98l2.935-2.936q2.681-2.698 3.472-3.489 .791-.796 .831-.883 .052-.11 .052-.308 0-.127-.008-.18-.009-.053-.044-.145-.057-.106-.176-.211-.114-.11-.233-.154-.114-.048-.268-.048-.154 0-.242 .035z"
+                              fill="#111111"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          data-pencil-id="RAtQo"
+                          data-pencil-name="Purchased status label"
+                          style='box-sizing: border-box; color: #83D575; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                        >
+                          Sudah Dibeli
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="m27Mk"
+                        data-pencil-name="Event title"
+                        style='box-sizing: border-box; color: #ffffffff; font-family: "Readex Pro", system-ui, sans-serif; font-size: 26px; font-style: normal; font-weight: 700; letter-spacing: 0px; line-height: 34px; text-align: left; width: 100%'
+                      >
+                        SHEILA ON 7 — GEN ON TRACK
+                      </div>
+                      <div
+                        data-pencil-id="cRDPE"
+                        data-pencil-name="Live schedule"
+                        style='box-sizing: border-box; color: #A3A3A3; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        27 Februari 2027, 19.00 WIB
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="zbcb9"
+                    data-pencil-name="Title section divider"
+                    style="background-color: #333333; box-sizing: border-box; flex-shrink: 0; height: 1px; width: 100%"
+                  ></div>
+                  <div
+                    data-pencil-id="bnDAk"
+                    data-pencil-name="Live stream description"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 8px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="CTpmS"
+                      data-pencil-name="Live stream description"
+                      style='box-sizing: border-box; color: #dededeff; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: 0.1px; line-height: 26px; text-align: left; width: 100%'
+                    >
+                      Saksikan Sheila on 7 live dari Tennis Indoor Senayan, Jakarta. Nikmati lagu-lagu
+                      favorit dan nyanyi bareng dari rumah. Dipersembahkan oleh Gen on Track.
+                    </div>
+                    <div
+                      data-pencil-id="kl4HC"
+                      data-pencil-name="Expand event description"
+                      style='box-sizing: border-box; color: #FFE500; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 21px; text-align: left; white-space: nowrap'
+                    >
+                      Selengkapnya
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="PmcUI"
+                    data-pencil-name="Event category"
+                    style="align-items: center; background-color: #242424; border-radius: 20px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 6px 12px; width: fit-content"
+                  >
+                    <div
+                      data-pencil-id="PsZIs"
+                      data-pencil-name="Konser category"
+                      style='box-sizing: border-box; color: #BBBBBB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                    >
+                      Konser
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="L8D6N"
+                    data-pencil-name="subscription-container"
+                    style="align-items: flex-start; border-radius: 4px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="jgqQx"
+                      data-pencil-name="Gen on Track subscription row"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 16px; height: fit-content; justify-content: flex-start; width: 100%"
+                    >
+                      <div
+                        data-pencil-id="zf8eB"
+                        data-pencil-name="Gen on Track initial avatar"
+                        style="align-items: center; border-radius: 100px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 52px; justify-content: center; overflow: hidden; position: relative; width: 52px"
+                      >
+                        <div
+                          style="border-radius: inherit; height: 100%; left: 0; overflow: hidden; position: absolute; top: 0; width: 100%; z-index: 0"
+                        >
+                          <div
+                            style="background-image: url('assets/still-42.jpg'); background-repeat: no-repeat; background-size: 100% 100%; height: 100%; left: 0; position: absolute; top: 0; transform-origin: 0 0; transform: matrix(1, 0, 0, 1, 0, 0); width: 100%"
+                          ></div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="CwhCQ"
+                        data-pencil-name="Gen on Track channel details"
+                        style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 4px; height: fit-content; justify-content: flex-start; width: 160px"
+                      >
+                        <div
+                          data-pencil-id="aOdNy"
+                          data-pencil-name="Event host"
+                          style='box-sizing: border-box; color: #ffffffff; font-family: "Readex Pro", system-ui, sans-serif; font-size: 18px; font-style: normal; font-weight: 600; letter-spacing: 0.1px; line-height: 23px; text-align: left; white-space: nowrap'
+                        >
+                          NARA LIVE
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="XV6O1"
+                        data-pencil-name="Subscribe to Gen on Track"
+                        style="align-items: center; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 40px; justify-content: center; outline-offset: -0.75px; outline: 1.5px solid #FFFFFF; padding: 0px 20px; width: fit-content"
+                      >
+                        <div
+                          data-pencil-id="i6jXi"
+                          data-pencil-name="Subscribe label"
+                          style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                        >
+                          Subscribe
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="v0nt4j"
+                    data-pencil-name="Event creators"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 18px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="se4Xp"
+                      data-pencil-name="Creators heading"
+                      style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 20px; font-style: normal; font-weight: 700; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                    >
+                      Penampil
+                    </div>
+                    <div
+                      data-pencil-id="m4Nuo3"
+                      data-pencil-name="Artist profile"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 32px; height: fit-content; justify-content: flex-start; width: 100%"
+                    >
+                      <div
+                        data-pencil-id="QvmEO"
+                        data-pencil-name="Sheila on 7 creator profile"
+                        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 14px; height: fit-content; justify-content: flex-start; width: fit-content"
+                      >
+                        <div
+                          data-pencil-id="asLYE"
+                          data-pencil-name="Sheila on 7 portrait"
+                          style="border-radius: 50%; box-sizing: border-box; flex-shrink: 0; height: 52px; overflow: hidden; position: relative; width: 52px"
+                        >
+                          <div
+                            style="border-radius: inherit; height: 100%; left: 0; overflow: hidden; position: absolute; top: 0; width: 100%; z-index: 0"
+                          >
+                            <div
+                              style="background-image: url('assets/still-42.jpg'); background-repeat: no-repeat; background-size: 100% 100%; height: 100%; left: 0; position: absolute; top: 0; transform-origin: 0 0; transform: matrix(1, 0, 0, 1, 0, 0); width: 100%"
+                            ></div>
+                          </div>
+                        </div>
+                        <div
+                          data-pencil-id="yX5Qr"
+                          data-pencil-name="Sheila on 7 identity"
+                          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 4px; height: fit-content; justify-content: flex-start; width: fit-content"
+                        >
+                          <div
+                            data-pencil-id="n3Ankx"
+                            data-pencil-name="Sheila on 7 name"
+                            style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                          >
+                            @nara
+                          </div>
+                          <div
+                            data-pencil-id="z0NY2"
+                            data-pencil-name="Sheila on 7 role"
+                            style='box-sizing: border-box; color: #A3A3A3; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                          >
+                            Sheila on 7
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <svg
+                    data-pencil-id="b1ehBl"
+                    data-pencil-name="Line 2"
+                    viewBox="0 0 916 1"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 1px; overflow: visible; width: 100%"
+                  >
+                    <rect y="-0.5" width="916" height="1" fill="#333333" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="N7HI9W"
+              data-pencil-name="Live chat sidebar"
+              style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; width: 300px"
+            >
+              <div
+                data-pencil-id="FlQox"
+                data-pencil-name="Live chat panel"
+                style="align-items: flex-start; background-color: #171717; border-radius: 8px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 732px; justify-content: flex-start; outline-offset: -0.5px; outline: 1px solid #333333; overflow: hidden; width: 100%"
+              >
+                <div
+                  data-pencil-id="S9gPb"
+                  data-pencil-name="Chat header"
+                  style="align-items: center; border-color: #333333; border-style: solid; border-width: 0px 0px 1px 0px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: 53.5px; justify-content: flex-start; margin: 0px 0px -0.5px 0px; padding: 16px; width: 300px"
+                >
+                  <svg
+                    data-pencil-id="a3FJFo"
+                    data-pencil-name="Live chat icon"
+                    viewBox="0 0 22 22"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="messages-square"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                  >
+                    <path
+                      d="M3.389 .945q-.462 .043-.924 .263-.462 .221-.795 .575-.483 .505-.682 1.23l-.064 .263v9.002q0 .924 .021 1.075 .113 .682 .693 1.058 .586 .376 1.246 .198 .221-.069 .36-.155 .145-.086 .451-.349 .221-.221 .903-.903 .746-.73 .977-.945 .231-.22 .344-.269l.15-.064 7.262-.022 .242-.086q.575-.177 1.026-.547 .451-.376 .693-.887 .22-.44 .284-.945 .022-.263 0-3.212v-2.949l-.064-.263q-.199-.725-.682-1.208-.704-.768-1.784-.881-.263-.022-4.817-.022-4.555 0-4.84 .043zM13.202 2.836q.306 .156 .462 .462l.065 .156v5.94l-.065 .156q-.177 .349-.553 .505-.086 .021-3.695 .043h-3.631l-.221 .064q-.22 .07-.483 .204-.263 .129-.44 .253-.178 .118-1.032 .977l-.859 .833 .021-8.975 .065-.156q.177-.392 .596-.505 .134-.043 4.882-.043l4.732 .021zM18.042 7.391q-.29 .091-.457 .333-.161 .241-.161 .526 0 .376 .263 .639 .134 .129 .274 .188 .145 .054 .387 .086 .241 .032 .37 .091 .135 .054 .253 .178 .123 .118 .193 .268l.065 .156 .021 9.018-.902-.902q-.704-.682-.946-.887-.241-.209-.526-.343-.199-.086-.462-.156l-.268-.064-3.583-.022q-3.609-.021-3.695-.043-.355-.134-.554-.526-.021-.092-.042-.221-.022-.134-.022-.596-.021-.66-.054-.757-.032-.102-.123-.22-.086-.124-.177-.188-.242-.178-.57-.178-.376 0-.639 .264-.199 .177-.242 .408-.043 .231-.021 .891 0 .419 .011 .575 .01 .151 .053 .328 .113 .397 .285 .693 .177 .295 .462 .585 .29 .285 .585 .462 .296 .172 .693 .285l.263 .064 7.219 .022 .129 .064q.134 .07 1.3 1.235 .838 .812 1.031 1 .199 .188 .355 .252 .354 .177 .725 .177 .505 0 .913-.306 .408-.311 .585-.838 .022-.113 .043-.816l.022-7.788q-.022-1.096-.043-1.472-.022-.285-.065-.505-.177-.618-.617-1.101-.441-.483-1.037-.725-.306-.113-.714-.167-.409-.053-.58 .033z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="eirWE"
+                    data-pencil-name="Chat title"
+                    style='box-sizing: border-box; color: #FFFFFF; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left'
+                  >
+                    Live Chat
+                  </div>
+                  <svg
+                    data-pencil-id="bfskh"
+                    data-pencil-name="Collapse chat vertically"
+                    viewBox="0 0 22 22"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="chevron-down"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                  >
+                    <path
+                      d="M5.258 7.369q-.397 .134-.596 .484-.064 .134-.064 .397 0 .263 .075 .408 .08 .14 2.927 2.992 2.852 2.847 2.992 2.927 .145 .075 .408 .075 .263 0 .403-.075 .145-.08 2.992-2.927 2.852-2.852 2.927-2.992 .08-.145 .08-.408 0-.263-.064-.397-.156-.264-.44-.419-.092-.043-.156-.065-.065-.021-.242-.021-.177 0-.242 .021-.064 .022-.177 .065-.156 .091-2.616 2.556l-2.465 2.46-4.442-4.42q-.489-.462-.661-.596-.134-.086-.311-.086h-.043q-.22 0-.285 .021z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-id="cXCwb"
+                  data-pencil-name="Pinned host message"
+                  style="align-items: flex-start; background-color: #222222; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 8px; height: fit-content; justify-content: flex-start; padding: 16px; width: 100%"
+                >
+                  <div
+                    data-pencil-id="nYx35"
+                    data-pencil-name="Pin attribution"
+                    style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 7px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <svg
+                      data-pencil-id="hTZxS"
+                      data-pencil-name="Pinned message icon"
+                      viewBox="0 0 12 12"
+                      preserveAspectRatio="xMidYMid meet"
+                      data-icon-name="pin"
+                      data-icon-set="lucide"
+                      xmlns="http://www.w3.org/2000/svg"
+                      style="box-sizing: border-box; flex-shrink: 0; height: 12px; overflow: visible; width: 12px"
+                    >
+                      <path
+                        d="M3.853 .516q-.264 .023-.516 .143-.278 .144-.483 .384-.203 .24-.299 .554-.024 .096-.035 .158-.012 .058-.012 .237 0 .217 .017 .32 .018 .099 .091 .269 .155 .372 .504 .63 .349 .258 .744 .281l.144 .012v.923q0 .937-.018 1.022-.017 .082-.041 .155-.05 .097-.164 .176-.114 .076-.545 .293-.551 .287-.635 .346-.206 .158-.355 .381-.149 .22-.211 .483-.023 .097-.029 .176-.006 .076-.006 .354 0 .276 .006 .343 .006 .065 .029 .147 .073 .193 .211 .348 .138 .156 .305 .241l.014 .011q.106 .05 .191 .074 .108 .011 .395 .023h2.353v1.969q0 .155 .029 .228 .032 .071 .103 .144 .073 .07 .161 .114 .091 .041 .199 .041 .108 0 .196-.041 .091-.044 .161-.114 .074-.073 .103-.144 .032-.073 .032-.228v-1.969h2.353q.287-.012 .395-.023 .085-.024 .191-.074l.014-.011q.167-.085 .305-.241 .138-.155 .211-.348 .023-.082 .029-.147 .006-.067 .006-.343 0-.278-.006-.354-.006-.079-.029-.176-.062-.263-.211-.483-.149-.223-.354-.381-.085-.059-.636-.346-.431-.217-.545-.293-.114-.079-.164-.176-.024-.073-.041-.155-.018-.085-.018-1.022v-.923l.144-.012q.395-.023 .744-.281 .349-.258 .504-.63 .073-.182 .091-.275 .017-.097 .017-.314-.011-.179-.017-.237-.006-.062-.03-.158-.096-.314-.301-.554-.203-.24-.481-.384-.252-.12-.539-.143-.155-.024-2.142-.024-1.986 0-2.129 .024zM8.209 1.547q.287 .132 .287 .457 0 .228-.158 .366-.155 .138-.407 .138-.071 0-.191 .032-.12 .029-.217 .076-.12 .073-.234 .188-.114 .111-.173 .243l-.011 .026q-.062 .106-.074 .179-.023 .097-.023 .337v2.062l.047 .132q.17 .542 .589 .829 .096 .059 .618 .331 .521 .27 .58 .326 .061 .052 .111 .134 .024 .062 .029 .109 .006 .047 .018 .228v.252h-6v-.252q.012-.181 .018-.228 .005-.047 .029-.109 .05-.082 .108-.14 .062-.062 .583-.325 .522-.267 .618-.326 .419-.287 .589-.829l.047-.132v-2.062q0-.24-.023-.337-.012-.073-.073-.179l-.012-.026q-.059-.132-.173-.243-.114-.115-.234-.188-.097-.047-.217-.076-.12-.032-.191-.032-.372 0-.504-.276-.108-.216-.014-.436 .096-.223 .325-.284 .059-.012 2.147-.012l2.101 .012z"
+                        fill="#d9be75"
+                      />
+                    </svg>
+                    <div
+                      data-pencil-id="cqMGx"
+                      data-pencil-name="Host pin label"
+                      style='box-sizing: border-box; color: #D9BE75; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left'
+                    >
+                      Disematkan oleh Gen on Track
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="Sp3qL"
+                    data-pencil-name="Pinned message row"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="T8pkEZ"
+                      data-pencil-name="Pinned sender profile picture"
+                      style="align-items: center; border-radius: 100px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; overflow: hidden; position: relative; width: 28px"
+                    >
+                      <div
+                        style="border-radius: inherit; height: 100%; left: 0; overflow: hidden; position: absolute; top: 0; width: 100%; z-index: 0"
+                      >
+                        <div
+                          style="background-image: url('assets/still-42.jpg'); background-repeat: no-repeat; background-size: 100% 100%; height: 100%; left: 0; position: absolute; top: 0; transform-origin: 0 0; transform: matrix(1, 0, 0, 1, 0, 0); width: 100%"
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="omznu"
+                      data-pencil-name="Pinned message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="haycJ"
+                        data-pencil-name="Pinned sender username"
+                        style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; width: 100%'
+                      >
+                        Gen on Track
+                      </div>
+                      <div
+                        data-pencil-id="XBs00"
+                        data-pencil-name="Pinned chat prompt"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Selamat datang di Gen on Track 2027! Lagu favoritmu? Tulis di chat, ya.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-id="bcnj5"
+                  data-pencil-name="Live chat messages"
+                  style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 14px; justify-content: flex-start; padding: 16px; width: 100%"
+                ><div id="s4-chatlist" style="display:flex;flex-direction:column;gap:18px;width:100%;flex-shrink:0"><div id="s4-f0" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#F5B38E;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">T</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#F5B38E;white-space:nowrap">Tasya</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Udah standby dari sore 😆</div>
+  </div>
+</div>
+<div id="s4-f1" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#E9A6F2;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">R</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#E9A6F2;white-space:nowrap">Rangga</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Semoga ada lagu lama juga</div>
+  </div>
+</div>
+<div id="s4-f2" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#9CC9F5;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">K</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#9CC9F5;white-space:nowrap">Kirana</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Lighting panggungnya cakep</div>
+  </div>
+</div>
+<div id="s4-f3" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#D9CA94;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">B</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#D9CA94;white-space:nowrap">Bima</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Salam dari Medan!</div>
+  </div>
+</div>
+                  <div
+                    data-pencil-id="enQKF"
+                    data-pencil-name="Message from Aditya"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="ThrbO"
+                      data-pencil-name="Aditya avatar"
+                      style="align-items: center; background-color: #B8C9F0; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="Ce7bF"
+                        data-pencil-name="Aditya initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        A
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="eGjy7"
+                      data-pencil-name="Aditya message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="l392dW"
+                        data-pencil-name="Message author and role"
+                        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: 100%"
+                      >
+                        <div
+                          data-pencil-id="MHVCu"
+                          data-pencil-name="Aditya username"
+                          style='box-sizing: border-box; color: #B8C9F0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                        >
+                          Aditya
+                        </div>
+                        <div
+                          data-pencil-id="b8fHP"
+                          data-pencil-name="Host badge"
+                          style="align-items: center; background-color: #FFE50026; border-radius: 3px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 1px 5px; width: fit-content"
+                        >
+                          <div
+                            data-pencil-id="a2WEIK"
+                            data-pencil-name="Role label"
+                            style='box-sizing: border-box; color: #FFE500; font-family: "Readex Pro", system-ui, sans-serif; font-size: 9px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 9px; text-align: left; white-space: nowrap'
+                          >
+                            Host
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="OxjCk"
+                        data-pencil-name="Aditya chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Jakarta siap nyanyi bareng 🙌
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="S5sdZ"
+                    data-pencil-name="Message from Nadia Putri"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="MVAO2"
+                      data-pencil-name="Nadia Putri avatar"
+                      style="align-items: center; background-color: #DFB8CB; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="We78H"
+                        data-pencil-name="Nadia Putri initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        N
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="uSMmi"
+                      data-pencil-name="Nadia Putri message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="z9V8D"
+                        data-pencil-name="Message author and role"
+                        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: 100%"
+                      >
+                        <div
+                          data-pencil-id="r1HjuQ"
+                          data-pencil-name="Nadia Putri username"
+                          style='box-sizing: border-box; color: #DFB8CB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                        >
+                          Nadia Putri
+                        </div>
+                        <div
+                          data-pencil-id="rkF16"
+                          data-pencil-name="Moderator badge"
+                          style="align-items: center; background-color: #B8C9F026; border-radius: 3px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 1px 5px; width: fit-content"
+                        >
+                          <div
+                            data-pencil-id="aw5c8"
+                            data-pencil-name="Role label"
+                            style='box-sizing: border-box; color: #B8C9F0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 9px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 9px; text-align: left; white-space: nowrap'
+                          >
+                            Moderator
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="HahYU"
+                        data-pencil-name="Nadia Putri chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Sheila on 7 keren banget di panggung!
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="x0v6wC"
+                    data-pencil-name="Message from Rizky"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="VqYEN"
+                      data-pencil-name="Rizky avatar"
+                      style="align-items: center; background-color: #D9CA94; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="grH0Q"
+                        data-pencil-name="Rizky initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        R
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="YBGFh"
+                      data-pencil-name="Rizky message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="IuuqO"
+                        data-pencil-name="Rizky username"
+                        style='box-sizing: border-box; color: #D9CA94; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Rizky
+                      </div>
+                      <div
+                        data-pencil-id="Gtd5Z"
+                        data-pencil-name="Rizky chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Tennis Indoor rame banget! 🔥
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="ZMKRQ"
+                    data-pencil-name="Message from Dinda"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="YyCLT"
+                      data-pencil-name="Dinda avatar"
+                      style="align-items: center; background-color: #B9D4BB; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="WhGB2"
+                        data-pencil-name="Dinda initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        D
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="kS7RX"
+                      data-pencil-name="Dinda message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="rTEpN"
+                        data-pencil-name="Dinda username"
+                        style='box-sizing: border-box; color: #B9D4BB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Dinda
+                      </div>
+                      <div
+                        data-pencil-id="DrTz6"
+                        data-pencil-name="Dinda chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Nonton konser dari rumah 🎶
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="PQLHD"
+                    data-pencil-name="Message from Fajar"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="HMiBy"
+                      data-pencil-name="Fajar avatar"
+                      style="align-items: center; background-color: #C8BAE5; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="NT6tQ"
+                        data-pencil-name="Fajar initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        F
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="IvWyw"
+                      data-pencil-name="Fajar message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="fPkEo"
+                        data-pencil-name="Fajar username"
+                        style='box-sizing: border-box; color: #C8BAE5; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Fajar
+                      </div>
+                      <div
+                        data-pencil-id="Vslz7"
+                        data-pencil-name="Fajar chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Audio sama videonya jernih banget 👍
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="GaP58"
+                    data-pencil-name="Message from Salsa"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="NhfND"
+                      data-pencil-name="Salsa avatar"
+                      style="align-items: center; background-color: #E0BCAA; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="r9kN8"
+                        data-pencil-name="Salsa initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        S
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="vxP36"
+                      data-pencil-name="Salsa message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="IQmXz"
+                        data-pencil-name="Salsa username"
+                        style='box-sizing: border-box; color: #E0BCAA; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Salsa
+                      </div>
+                      <div
+                        data-pencil-id="TXBFT"
+                        data-pencil-name="Salsa chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Bandung hadir! Salam buat Sheila on 7.
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="iKzc6"
+                    data-pencil-name="Message from Bagas"
+                    style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="lyeqh"
+                      data-pencil-name="Bagas avatar"
+                      style="align-items: center; background-color: #AFCFD1; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+                    >
+                      <div
+                        data-pencil-id="TMKPO"
+                        data-pencil-name="Bagas initial"
+                        style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        B
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="oOMSy"
+                      data-pencil-name="Bagas message content"
+                      style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="E1D5q"
+                        data-pencil-name="Bagas username"
+                        style='box-sizing: border-box; color: #AFCFD1; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Bagas
+                      </div>
+                      <div
+                        data-pencil-id="RjXAA"
+                        data-pencil-name="Bagas chat text"
+                        style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 17px; text-align: left; width: 100%'
+                      >
+                        Makasih Gen on Track udah siaran!
+                      </div>
+                    </div>
+                  </div>
+                <div id="s4-x0" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#FFD60A;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">A</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#FFD60A;white-space:nowrap">Andra</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Akhirnya bisa ikut chat! Halo Sheila on 7 👋</div>
+  </div>
+</div>
+<div id="s4-x1" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#C9B6F5;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">N</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#C9B6F5;white-space:nowrap">Nadia Putri</div><div style="background:#2E2A12;border-radius:4px;padding:1px 6px;font:600 10px 'Readex Pro',sans-serif;color:#FFD60A">Moderator</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Halo Andra, selamat menikmati konsernya! 🎉</div>
+  </div>
+</div>
+<div id="s4-x2" class="xmsg" style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;width:100%;flex-shrink:0">
+  <div style="width:28px;height:28px;border-radius:14px;background:#9CF5C2;display:flex;align-items:center;justify-content:center;flex-shrink:0;font:600 11px 'Readex Pro',sans-serif;color:#252525">F</div>
+  <div style="display:flex;flex-direction:column;gap:4px;flex:1 1 0">
+    <div style="display:flex;gap:6px;align-items:center"><div style="font:600 11px 'Readex Pro',sans-serif;color:#9CF5C2;white-space:nowrap">Fajar</div></div>
+    <div style="font:400 12px/17px 'Readex Pro',sans-serif;color:#E8E8E8;width:100%">Pas banget, habis ini lagu hits-nya 🔥</div>
+  </div>
+</div></div></div>
+                <div
+                  data-pencil-id="SSeHr"
+                  data-pencil-name="Chat composer"
+                  style="align-items: flex-start; border-color: #333333; border-style: solid; border-width: 1px 0px 0px 0px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 12px; height: 119.5px; justify-content: flex-start; margin: -0.5px 0px 0px 0px; padding: 16px; width: 300px"
+                >
+                  <div
+                    data-pencil-id="XybTE"
+                    data-pencil-name="Message input"
+                    style="align-items: center; background-color: #242424; border-radius: 6px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: flex-start; outline-offset: -0.5px; outline: 1px solid #444444; padding: 0px 12px; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="Q66RQ"
+                      data-pencil-name="Message placeholder"
+                      style='box-sizing: border-box; color: #A8A8A8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                    >
+                      Tulis pesan...
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-id="xbSDx"
+                    data-pencil-name="Composer actions"
+                    style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-end; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="dcfFB"
+                      data-pencil-name="Send chat message"
+                      style="align-items: center; background-color: #FFFFFF; border-radius: 16px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 32px; justify-content: flex-start; padding: 0px 12px; width: fit-content"
+                    >
+                      <div
+                        data-pencil-id="GsYfc"
+                        data-pencil-name="Send message label"
+                        style='box-sizing: border-box; color: #111111; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                      >
+                        Kirim
+                      </div>
+                      <svg
+                        data-pencil-id="p3TBr2"
+                        data-pencil-name="Send message icon"
+                        viewBox="0 0 14 14"
+                        preserveAspectRatio="xMidYMid meet"
+                        data-icon-name="send"
+                        data-icon-set="lucide"
+                        xmlns="http://www.w3.org/2000/svg"
+                        style="box-sizing: border-box; flex-shrink: 0; height: 14px; overflow: visible; width: 14px"
+                      >
+                        <path
+                          d="M12.431 .588q-.013 .014-.027 .014-.041 0-.602 .181l-5.195 1.78q-5.404 1.846-5.53 1.904-.264 .123-.397 .383-.133 .26-.078 .526 .027 .195 .147 .373 .119 .174 .287 .27 .099 .044 2.399 .967 2.304 .923 2.403 .981 .14 .069 .208 .222 .045 .059 .968 2.362 .923 2.301 .967 2.413 .096 .168 .27 .287 .178 .12 .373 .161 .239 .027 .468-.068 .232-.099 .359-.298 .082-.095 .154-.307 .208-.574 1.999-5.831 1.794-5.257 1.808-5.326 .014-.099 0-.211-.041-.363-.328-.592-.287-.232-.653-.191zM8.555 4.621l-2.269 2.253-1.99-.797q-1.985-.8-1.972-.813l8.47-2.899q.014 0-2.239 2.256zM11.481 3.681q-.099 .267-1.456 4.228-1.275 3.753-1.289 3.767-.013 .013-.574-1.384l-1.036-2.578 4.509-4.508q0 0-.154 .475z"
+                          fill="#111111"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></div></div><div style="position:absolute;left:0;top:596px;width:1060px;height:30px;border-radius:0 0 28px 28px;background:linear-gradient(#cfcfcf,#9a9a9a)"></div></div><div id="s06-ph" class="rig" style="left:1300px;top:230px;width:380px;height:800px;border-radius:58px;background:#111;border:12px solid #2a2a2a;box-sizing:border-box;overflow:hidden;box-shadow:0 40px 90px rgba(18,18,18,0.25)"><div style="position:absolute;left:0;top:0;width:390px;height:868px;zoom:0.913"><div id="m1-screen"
+      data-pencil-id="TlKQC"
+      data-pencil-name="Mobile 01 — Live stream — chat expanded"
+      style="align-items: flex-start; background-color: #111111; box-sizing: border-box; display: flex; flex-direction: column; gap: 0px; height: fit-content; justify-content: flex-start; overflow: hidden; width: 390px"
+    >
+      <div
+        data-pencil-id="Co5Vz"
+        data-pencil-name="Mobile status bar"
+        style="align-items: center; background-color: #111111; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 62px; justify-content: space-between; padding: 0px 24px; width: 100%"
+      >
+        <div
+          data-pencil-id="Rbxbq"
+          data-pencil-name="Status time"
+          style="box-sizing: border-box; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap"
+        >
+          9:41
+        </div>
+        <div
+          data-pencil-id="Te2rI"
+          data-pencil-name="Status indicators"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: fit-content"
+        >
+          <svg
+            data-pencil-id="c5c0U"
+            data-pencil-name="Status signal"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="signal"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M15.419 2.142q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 5.865 0 5.744 .033 5.865 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-5.798 0-5.661-.033-5.798-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM11.932 4.98q-.22 .017-.381 .179-.162 .162-.195 .382-.034 .137-.034 4.395 0 4.258 .034 4.362 .033 .22 .186 .357 .241 .237 .561 .212 .323-.025 .51-.299l.033-.033q.054-.067 .071-.237 .016-.203 .033-.971v-7.786l-.05-.116q-.104-.258-.307-.374-.203-.12-.461-.071zM8.313 7.819q-.307 .104-.46 .374l-.05 .104v6.001l.033 .116q.104 .258 .357 .395 .12 .049 .307 .049 .187 0 .307-.049 .253-.137 .357-.395l.033-.116v-6.001l-.049-.104q-.121-.22-.341-.324-.104-.05-.274-.058-.17-.008-.22 .008zM4.794 10.642q-.17 .049-.316 .186-.145 .137-.195 .308-.033 .12-.033 1.626 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM1.307 13.48q-.286 .034-.464 .283-.179 .245-.113 .535 .034 .22 .187 .357 .204 .203 .511 .203 .17 0 .29-.049 .253-.121 .345-.357 .095-.241 .037-.486-.058-.249-.282-.39-.22-.145-.511-.096z"
+              fill="#ffffff"
+            />
+          </svg>
+          <svg
+            data-pencil-id="DxRBt"
+            data-pencil-name="Status wifi"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="wifi"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M8.039 2.855q-1.917 .071-3.714 .777-1.793 .701-3.254 1.979-.22 .187-.291 .332-.066 .141-.066 .295 0 .307 .212 .511 .211 .203 .535 .186 .154 0 .253-.05 .104-.049 .378-.273 .494-.407 .917-.698 2.021-1.357 4.462-1.602 2.44-.249 4.702 .635 1.461 .594 2.735 1.665 .274 .224 .374 .273 .104 .05 .257 .05 .324 .017 .536-.186 .211-.204 .211-.511 0-.154-.07-.295-.067-.145-.287-.332-1.701-1.481-3.876-2.195-1.511-.511-2.993-.561l-.477-.016q-.116 0-.544 .016zM7.923 6.392q-1.158 .087-2.262 .518-1.104 .432-2.042 1.183-.253 .204-.456 .407-.204 .203-.237 .291-.087 .149-.087 .319 0 .17 .075 .324 .078 .153 .24 .257 .162 .1 .332 .116 .171 .017 .303-.041 .137-.058 .307-.212 1.258-1.174 2.823-1.565 1.564-.39 3.092-.016 1.531 .373 2.706 1.428 .324 .274 .465 .348 .145 .075 .332 .058 .186-.016 .34-.116 .154-.104 .228-.245 .079-.145 .079-.332 0-.191-.079-.332-.074-.145-.473-.494-.398-.348-.793-.606-1.104-.73-2.345-1.05-1.24-.323-2.548-.24zM7.956 9.961q-.664 .087-1.257 .357-.407 .187-.818 .502-.407 .316-.494 .519-.133 .307 0 .598 .137 .286 .461 .39 .357 .099 .714-.224 .834-.764 1.938-.764 1.104 0 1.938 .764 .357 .323 .731 .224 .307-.104 .44-.39 .137-.291 .004-.598-.087-.203-.498-.519-.407-.315-.814-.502-.527-.253-1.158-.345-.626-.095-1.187-.012zM8.38 13.48q-.22 .034-.39 .204-.254 .257-.187 .614 .066 .357 .39 .511 .12 .049 .307 .049 .307 0 .511-.203 .153-.154 .186-.357 .067-.373-.191-.627-.253-.257-.626-.191z"
+              fill="#ffffff"
+            />
+          </svg>
+          <svg
+            data-pencil-id="p5l6yO"
+            data-pencil-name="Status battery-full"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="battery-full"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M2.399 3.586q-.681 .153-1.133 .656-.448 .502-.536 1.199-.033 .187-.033 3.059 0 2.872 .033 3.059 .034 .373 .204 .714 .187 .394 .535 .685 .349 .286 .793 .423l.187 .066 8.616-.016q.664 0 .768-.034 .593-.17 .992-.568 .402-.403 .573-.996 .033-.104 .033-.577l.016-2.756-.016-2.756q0-.473-.033-.577-.154-.593-.557-.992-.398-.402-.975-.572l-.17-.05h-8.484q-.68 .016-.813 .033zM11.613 5.014q.253 .12 .373 .373l.05 .121v5.984l-.05 .121q-.17 .336-.527 .407-.12 .033-4.37 .033-4.25 0-4.379-.025-.124-.025-.211-.067-.083-.045-.171-.137-.083-.095-.137-.195l-.049-.12v-6.018l.049-.12q.071-.154 .204-.262 .137-.112 .307-.129 .12-.033 4.453-.016h4.337zM4.08 6.392q-.154 .033-.291 .161-.132 .129-.203 .283-.033 .083-.033 .303v1.361 1.361q0 .22 .033 .303 .104 .258 .357 .395 .12 .049 .307 .049 .187 0 .307-.049 .253-.137 .357-.395 .033-.083 .033-.303v-1.361-1.361q0-.22-.033-.303-.104-.241-.344-.366-.237-.128-.49-.078zM6.919 6.392q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 1.627 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM9.741 6.392q-.137 .033-.266 .137-.124 .099-.186 .22-.058 .12-.075 .386-.017 .261-.017 1.365 0 1.104 .017 1.37 .017 .261 .066 .381 .054 .083 .146 .171 .095 .083 .195 .137 .29 .132 .585 0 .299-.137 .386-.444 .033-.1 .033-1.615 0-1.515-.033-1.615-.071-.219-.241-.348-.17-.129-.39-.145-.137-.017-.22 0zM15.419 6.392q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 1.627 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016z"
+              fill="#ffffff"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        data-pencil-id="JHUDX"
+        data-pencil-name="Mobile ad banner placement"
+        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 12px 0px; width: 100%"
+      >
+        <div
+          data-pencil-id="UEsgu"
+          data-pencil-name="Advertisement 728 × 90"
+          style="align-items: center; background-color: #1D1D1D; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 50px; justify-content: center; overflow: hidden; width: 320px"
+        >
+          <div
+            data-pencil-id="LvCL1"
+            data-pencil-name="728 x 90"
+            style='box-sizing: border-box; color: #777777; font-family: "Readex Pro", system-ui, sans-serif; font-size: 10px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            Iklan
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-id="ILaso"
+        data-pencil-name="Live video player"
+        style="align-items: center; background-color: #10151C; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 219.375px; justify-content: flex-end; overflow: hidden; position: relative; width: 100%"
+      >
+        <div
+          data-pencil-id="OlbrG"
+          data-pencil-name="Fictional artist — live concert on stage"
+          style="background-image: url('assets/still-60.jpg'); background-position: center; background-repeat: no-repeat; background-size: cover; box-sizing: border-box; height: 219.375px; left: 0px; position: absolute; top: 0px; width: 390px; z-index: 0"
+        ><video id="s06-v2" class="clip vid" src="assets/got.mp4" data-start="0" data-duration="7.0" data-media-start="115.00" data-track-index="0" muted playsinline style=""></video></div>
+        <div
+          data-pencil-id="HInfs"
+          data-pencil-name="Translucent playback overlay"
+          style="align-items: flex-start; background-image: linear-gradient(0deg, #000000D9 0%, #00000000 100%); background-repeat: no-repeat; background-size: 100% 100%; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 8px; height: fit-content; justify-content: flex-start; padding: 8px 12px; position: relative; width: 100%; z-index: 1"
+        >
+          <div
+            data-pencil-id="Z5CFAG"
+            data-pencil-name="Thin live broadcast indicator"
+            style="align-items: flex-start; border-radius: 2px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 3px; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="KDmu2"
+              data-pencil-name="Active Indicator"
+              style="background-color: #F04452; border-radius: 2px; box-sizing: border-box; flex: 1 1 0; height: 3px"
+            ></div>
+          </div>
+          <div
+            data-pencil-id="j3HyN"
+            data-pencil-name="Video playback controls"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 4px; height: 44px; justify-content: space-between; overflow: hidden; width: 100%"
+          >
+            <div
+              data-pencil-id="ZxsSl"
+              data-pencil-name="Left"
+              style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="S5XYsU"
+                data-pencil-name="Pause live video"
+                style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: 44px; justify-content: center; padding: 6px; width: 44px"
+              >
+                <svg
+                  data-pencil-id="T2HFtb"
+                  data-pencil-name="Pause playback"
+                  viewBox="0 0 20 20"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="pause"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                >
+                  <path
+                    d="M4.6 1.719q-.401 .083-.762 .439-.176 .181-.278 .332-.098 .152-.162 .391l-.058 .18v13.878l.058 .18q.064 .239 .162 .391 .102 .151 .278 .332 .342 .337 .762 .439 .18 .039 1.65 .039 1.47 0 1.65-.039 .42-.102 .762-.439 .176-.181 .274-.332 .102-.152 .166-.391l.058-.18v-13.878l-.058-.18q-.064-.239-.166-.391-.098-.151-.274-.332-.361-.356-.781-.439-.181-.039-1.641-.039-1.46 0-1.64 .039zM12.1 1.719q-.401 .083-.762 .439-.176 .181-.278 .332-.098 .152-.162 .391l-.058 .18v13.878l.058 .18q.064 .239 .162 .391 .102 .151 .278 .332 .342 .337 .762 .439 .18 .039 1.65 .039 1.47 0 1.65-.039 .42-.102 .762-.439 .176-.181 .274-.332 .102-.152 .166-.391l.058-.18v-13.878l-.058-.18q-.064-.239-.166-.391-.098-.151-.274-.332-.361-.356-.781-.439-.181-.039-1.641-.039-1.46 0-1.64 .039zM7.5 10v6.68h-2.5v-13.36h2.5zM15 10v6.68h-2.5v-13.36h2.5z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-id="e1ze0o"
+                data-pencil-name="sound-control"
+                style="align-items: center; background-color: #FFFFFF1A; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: center; padding: 6px; width: 44px"
+              >
+                <svg
+                  data-pencil-id="i9zNo"
+                  data-pencil-name="Mobile volume icon"
+                  viewBox="0 0 20 20"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="volume-2"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                >
+                  <path
+                    d="M8.359 2.519q-.239 .04-.439 .162-.122 .058-.391 .312-.268 .249-1.308 1.289-1.543 1.519-1.602 1.529-.058 .009-1.221 .029-.957 0-1.176 .019-.22 .02-.44 .142-.342 .161-.571 .439-.23 .279-.332 .64-.02 .122-.039 .542v2.378 2.378q.019 .42 .039 .542 .122 .439 .439 .752 .323 .308 .743 .449 .097 .02 .317 .039h1.001q1.182 .02 1.24 .029 .059 .01 1.568 1.514 1.513 1.499 1.611 1.558 .322 .22 .693 .239 .371 .02 .728-.161 .161-.078 .351-.259 .191-.181 .269-.361l.039-.059q.063-.122 .083-.361 .02-.298 .039-1.397v-10.102q-.019-1.099-.039-1.201-.122-.479-.513-.787-.39-.312-.869-.312-.161 0-.22 .019zM15.899 3.901q-.157 .039-.298 .161-.142 .118-.201 .23-.058 .107-.083 .249-.019 .137-.019 .239 .044 .279 .361 .62 1.519 1.641 1.802 3.819 .02 .283 .02 .781 0 .498-.02 .781-.283 2.178-1.802 3.819-.239 .258-.312 .459-.069 .2-.02 .42 .054 .219 .22 .4 .171 .181 .449 .234 .283 .049 .503-.073 .161-.078 .488-.43 .332-.351 .611-.732 1.162-1.616 1.469-3.594 .313-1.982-.307-3.862-.278-.82-.65-1.48-.371-.664-.908-1.323-.464-.561-.703-.679-.117-.039-.327-.048-.21-.01-.273 .009zM8.32 10v5.479l-1.279-1.28q-1.279-1.26-1.382-1.338-.298-.2-.62-.283-.117-.039-.308-.049-.19-.009-1.049-.029h-1.182v-5h1.182q.859-.02 1.049-.029 .191-.01 .308-.049 .381-.103 .659-.303 .103-.078 1.363-1.338l1.259-1.26q0 0 0 5.479zM13.081 6.699q-.239 .103-.4 .293-.161 .186-.181 .43 0 .176 .039 .307 .039 .132 .181 .352 .322 .479 .459 .879 .083 .278 .112 .478 .029 .201 .029 .562 0 .361-.029 .562-.029 .2-.112 .478-.137 .4-.459 .879-.161 .259-.2 .381-.079 .381 .141 .693 .22 .308 .576 .327 .362 .02 .601-.161 .161-.141 .42-.561 .264-.42 .4-.796 .44-1.162 .308-2.359-.127-1.201-.825-2.241-.279-.4-.542-.483-.117-.039-.279-.039-.161 0-.239 .019z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-id="EBTiK"
+                data-pencil-name="Live broadcast badge"
+                style="align-items: center; background-color: #D92D3A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 4px; height: 28px; justify-content: center; padding: 0px 10px; width: fit-content"
+              >
+                <div
+                  data-pencil-id="rE6Ab"
+                  data-pencil-name="Live status dot"
+                  style="background-color: #FFFFFF; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; height: 6px; width: 6px"
+                ></div>
+                <div
+                  data-pencil-id="nGSZC"
+                  data-pencil-name="Live broadcast indicator"
+                  style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 10px; font-style: normal; font-weight: 700; letter-spacing: 0.5px; line-height: 13px; text-align: center; white-space: nowrap'
+                >
+                  LIVE
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="L9dtH"
+              data-pencil-name="Player display controls"
+              style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-end; width: fit-content"
+            >
+              <div
+                data-pencil-id="a1ztOq"
+                data-pencil-name="Video quality settings"
+                style="align-items: center; background-color: #FFFFFF1A; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 44px; justify-content: center; width: 44px"
+              >
+                <svg
+                  data-pencil-id="MbQ0t"
+                  data-pencil-name="Video settings"
+                  viewBox="0 0 20 20"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="settings"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                >
+                  <path
+                    d="M9.722 .859q-.044 .02-.22 .039-.464 .083-.913 .342-.449 .259-.728 .62-.283 .342-.415 .664-.127 .318-.224 .816-.044 .259-.103 .41-.058 .151-.19 .283-.127 .127-.298 .22-.171 .088-.352 .127-.278 .039-.698-.122-.283-.117-.483-.156-.196-.044-.518-.044-.4-.02-.64 .044-.781 .156-1.342 .688-.557 .532-.777 1.265-.219 .727-.019 1.484 .239 .879 1.04 1.519 .259 .224 .376 .434 .122 .21 .122 .508 0 .298-.122 .508-.117 .21-.376 .434-.581 .459-.84 .996-.303 .601-.303 1.25 0 .65 .303 1.25 .278 .542 .757 .923 .483 .381 1.059 .518 .86 .22 1.802-.161 .361-.137 .679-.088 .322 .049 .591 .303 .268 .249 .332 .708 .078 .537 .298 .981 .322 .659 .961 1.069 .64 .411 1.377 .45 .884 .039 1.631-.43 .752-.469 1.089-1.289 .122-.322 .181-.733 .063-.41 .239-.629 .181-.22 .42-.342 .444-.2 .981 0 .323 .141 .562 .195 .239 .049 .537 .049 .464 0 .884-.142 .62-.2 1.079-.659 .659-.639 .796-1.518 .142-.884-.259-1.705-.259-.537-.82-.976-.279-.22-.401-.44-.117-.224-.117-.522 0-.298 .117-.508 .122-.21 .381-.434 .44-.337 .684-.738 .42-.62 .459-1.347 .039-.733-.293-1.392-.327-.659-.938-1.069-.61-.41-1.308-.454-.362-.039-.684 .014-.317 .049-.698 .21-.298 .117-.508 .117-.21 0-.454-.117-.239-.122-.42-.342-.176-.219-.239-.629-.059-.411-.181-.733-.259-.62-.791-1.069-.527-.449-1.206-.591-.122-.039-.454-.059-.327-.019-.405 0zM10.439 2.622q.22 .098 .381 .259 .161 .161 .22 .361 .039 .098 .078 .376 .161 .962 .801 1.602 .522 .542 1.26 .742 .18 .058 .288 .068 .112 .01 .415 .01 .356 0 .566-.039 .21-.039 .552-.181 .298-.122 .527-.122 .235 0 .494 .142 .117 .058 .268 .2 .152 .142 .21 .259 .122 .239 .122 .513 0 .268-.122 .507-.058 .142-.142 .235-.078 .088-.258 .224-1.099 .884-1.099 2.222 0 1.338 1.099 2.222 .219 .18 .327 .332 .112 .146 .156 .346 .098 .44-.083 .801-.058 .117-.21 .269-.151 .151-.268 .21-.279 .122-.503 .122-.22 0-.552-.132-.327-.132-.576-.181-.249-.049-.591-.029-.601 .02-1.079 .239-.659 .323-1.07 .874-.41 .547-.532 1.289-.039 .298-.078 .396-.059 .2-.22 .361-.161 .161-.361 .259-.117 .063-.19 .073-.069 .01-.269 .01-.2 0-.273-.01-.069-.01-.166-.073-.44-.2-.601-.596-.039-.102-.078-.342-.083-.522-.244-.859-.259-.581-.738-.981-.478-.401-1.079-.562-.18-.058-.293-.068-.107-.01-.41-.01-.356 0-.566 .039-.21 .039-.552 .181-.298 .122-.532 .122-.23 0-.488-.122-.118-.059-.269-.21-.151-.152-.21-.269-.181-.361-.083-.801 .044-.2 .151-.346 .113-.152 .332-.332 .86-.684 1.06-1.724 .039-.176 .039-.498 0-.322-.039-.498-.2-1.021-1.04-1.724-.2-.136-.283-.224-.078-.093-.137-.235-.161-.337-.103-.678 .064-.342 .303-.601 .239-.259 .601-.322 .18-.02 .337 .005 .161 .019 .4 .117 .322 .122 .581 .171 .259 .049 .596 .029 .342-.02 .581-.068 .244-.054 .542-.21 .439-.22 .781-.562 .601-.62 .762-1.562 .039-.298 .078-.42 .059-.157 .21-.327 .151-.171 .298-.24 .151-.073 .259-.102 .112-.03 .293-.02 .18 .01 .249 .02 .073 .01 .19 .073zM9.482 6.719q-1.284 .219-2.06 1.181-.264 .318-.415 .64-.147 .322-.269 .742-.039 .156-.049 .279-.009 .117-.009 .439 0 .4 .039 .62 .039 .22 .161 .542 .239 .679 .757 1.201 .522 .518 1.201 .757 .322 .122 .542 .161 .22 .039 .62 .039 .4 0 .62-.039 .22-.039 .542-.161 .679-.239 1.196-.757 .523-.522 .762-1.201 .122-.322 .161-.542 .039-.22 .039-.62 0-.4-.039-.62-.039-.22-.161-.542-.298-.796-.952-1.358-.649-.561-1.489-.742-.2-.039-.611-.049-.41-.009-.586 .03zM10.42 8.379q.4 .102 .747 .454 .352 .347 .454 .747 .039 .181 .039 .42 0 .239-.039 .4-.102 .42-.434 .762-.328 .337-.767 .459-.161 .039-.42 .039-.259 0-.42-.039-.439-.122-.771-.459-.328-.342-.43-.762-.039-.161-.039-.4 0-.239 .039-.42 .083-.322 .322-.62 .239-.298 .581-.459 .498-.259 1.138-.122z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-id="w1pbG5"
+                data-pencil-name="Fullscreen control"
+                style="align-items: center; background-color: #FFFFFF1A; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: center; padding: 6px; width: 44px"
+              >
+                <svg
+                  data-pencil-id="M7B85"
+                  data-pencil-name="Fullscreen"
+                  viewBox="0 0 20 20"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="maximize"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+                >
+                  <path
+                    d="M3.721 1.719q-.62 .102-1.114 .503-.488 .4-.727 .957l-.02 .063q-.122 .278-.151 .498-.029 .22-.029 1.299v1.602q0 .219 .039 .317 .122 .303 .42 .464 .141 .058 .351 .068 .21 .01 .337-.049 .132-.063 .249-.18 .122-.122 .186-.24l.058-.141 .02-2.901 .058-.141q.142-.298 .44-.44l.142-.058 2.9-.02 .142-.058q.117-.064 .234-.181 .122-.122 .181-.249 .063-.132 .053-.342-.009-.21-.073-.337-.059-.132-.19-.249-.127-.122-.249-.171-.118-.053-.337-.053h-1.28q-1.479 0-1.64 .039zM13.042 1.719q-.142 .063-.273 .185-.127 .117-.191 .249-.058 .127-.068 .337-.01 .21 .049 .342 .063 .127 .18 .249 .122 .117 .24 .181l.141 .058 2.901 .02 .141 .058q.298 .142 .44 .44l.058 .141 .02 2.901 .058 .141q.064 .118 .181 .24 .122 .117 .249 .18 .132 .059 .342 .049 .21-.01 .351-.068 .298-.161 .42-.464 .039-.098 .039-.317v-1.382l-.019-1.358q0-.239-.039-.361-.362-1.162-1.402-1.641-.2-.097-.4-.161-.142-.039-.371-.049-.23-.009-1.367-.009h-1.363q-.239 0-.317 .039zM2.28 12.539q-.18 .039-.332 .181-.146 .141-.229 .322-.039 .098-.039 .317v1.382l.019 1.358q0 .239 .039 .361 .42 1.382 1.802 1.802 .122 .039 .361 .039l1.358 .019h1.382q.219 0 .317-.039 .303-.122 .464-.42 .059-.141 .059-.361 0-.142-.01-.2-.01-.059-.049-.161-.064-.117-.195-.235-.127-.122-.249-.171-.118-.053-.318-.053h-1.162q-1.338 0-1.479-.039-.42-.083-.621-.479l-.058-.141-.02-2.901-.058-.141q-.064-.118-.176-.225-.107-.112-.23-.171-.117-.063-.288-.073-.166-.01-.288 .029zM17.28 12.539q-.18 .039-.322 .161-.137 .122-.22 .279-.039 .102-.039 .302l-.039 2.74-.058 .141q-.201 .396-.62 .479-.142 .039-1.48 .039h-1.162q-.2 0-.322 .053-.118 .049-.249 .171-.127 .118-.191 .235-.039 .102-.049 .161-.009 .058-.009 .2 0 .22 .058 .361 .161 .298 .464 .42 .098 .039 .317 .039h1.382l1.358-.019q.239 0 .361-.039 1.382-.42 1.802-1.802 .039-.122 .039-.361l.019-1.358v-1.382q0-.219-.039-.317-.122-.303-.415-.449-.288-.152-.586-.054z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-id="X7imK"
+          data-pencil-name="Live viewers"
+          style="align-items: center; background-color: #00000080; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; gap: 5px; height: 26px; justify-content: center; left: 12px; padding: 0px 8px; position: absolute; top: 12px; width: fit-content; z-index: 2"
+        >
+          <svg
+            data-pencil-id="ZR4Wr"
+            data-pencil-name="Viewer count icon"
+            viewBox="0 0 12 12"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="eye"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 12px; overflow: visible; width: 12px"
+          >
+            <path
+              d="M5.725 2.016q-1.058 .035-2.048 .463-.988 .424-1.758 1.18-.815 .794-1.26 1.764-.094 .217-.126 .325-.029 .108-.029 .252 0 .144 .029 .246 .032 .103 .114 .305 .326 .709 .835 1.321 .51 .612 1.146 1.069 1.248 .862 2.821 1.032 .179 .023 .551 .023 .372 0 .539-.023 1.034-.109 1.928-.516 .893-.41 1.614-1.104 .826-.806 1.272-1.802 .082-.202 .111-.305 .032-.102 .032-.246 0-.144-.032-.246-.029-.103-.111-.305-.314-.674-.8-1.271-.484-.601-1.096-1.046-.721-.528-1.567-.815-.847-.29-1.735-.313-.178 0-.43 .012zM6.577 3.035q1.26 .144 2.291 .902 1.031 .756 1.559 1.908l.073 .155-.073 .167q-.539 1.154-1.571 1.904-1.031 .75-2.34 .906-.156 .011-.516 .011-.36 0-.516-.011-.949-.109-1.76-.534-.809-.427-1.421-1.136-.443-.528-.73-1.152l-.073-.155 .073-.155q.372-.818 1.02-1.453 .647-.636 1.5-.997 .779-.336 1.667-.383 .12-.012 .395 0 .276 .011 .422 .023zM5.689 4.031q-.77 .132-1.236 .709-.158 .191-.249 .384-.088 .193-.161 .445-.023 .094-.029 .167-.006 .071-.006 .264 0 .24 .023 .372 .024 .132 .097 .325 .144 .407 .454 .721 .314 .311 .721 .454 .193 .073 .325 .097 .132 .023 .372 .023 .24 0 .372-.023 .132-.024 .325-.097 .408-.143 .718-.454 .314-.314 .457-.721 .073-.193 .097-.325 .023-.132 .023-.372 0-.24-.023-.372-.024-.132-.097-.325-.179-.478-.571-.815-.39-.337-.894-.445-.12-.023-.366-.029-.246-.006-.352 .017zM6.252 5.027q.24 .062 .448 .273 .211 .208 .273 .448 .023 .108 .023 .252 0 .144-.023 .24-.062 .252-.261 .457-.196 .202-.46 .276-.097 .023-.252 .023-.155 0-.252-.023-.264-.074-.463-.276-.196-.205-.258-.457-.023-.096-.023-.24 0-.144 .023-.252 .05-.193 .194-.372 .143-.179 .348-.275 .299-.156 .683-.074z"
+              fill="#ffffff"
+            />
+          </svg>
+          <div
+            data-pencil-id="V2XRrj"
+            data-pencil-name="Current users count"
+            style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 10px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 13px; text-align: left; white-space: nowrap'
+          >
+            1,3 rb menonton
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-id="qTINa"
+        data-pencil-name="Live chat panel"
+        style="align-items: flex-start; background-color: #171717; border-radius: 16px 16px 0px 0px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 512.625px; justify-content: flex-start; overflow: hidden; width: 100%"
+      >
+        <div
+          data-pencil-id="KGqdr"
+          data-pencil-name="Chat drag handle area"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 20px; justify-content: center; width: 100%"
+        >
+          <div
+            data-pencil-id="kSY9R"
+            data-pencil-name="Chat drag handle"
+            style="background-color: #666666; border-radius: 2px; box-sizing: border-box; flex-shrink: 0; height: 4px; width: 36px"
+          ></div>
+        </div>
+        <div
+          data-pencil-id="F17qIx"
+          data-pencil-name="Chat header"
+          style="align-items: center; border-color: #333333; border-style: solid; border-width: 0px 0px 1px 0px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 8px; height: 63.5px; justify-content: flex-start; margin: 0px 0px -0.5px 0px; padding: 0px 12px 8px 16px; width: 390px"
+        >
+          <div
+            data-pencil-id="Bstrf"
+            data-pencil-name="Chat heading"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 0px; height: fit-content; justify-content: flex-start"
+          >
+            <div
+              data-pencil-id="VQod6"
+              data-pencil-name="Chat title"
+              style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 20px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; width: 100%'
+            >
+              Live Chat
+            </div>
+          </div>
+          <div
+            data-pencil-id="x067s"
+            data-pencil-name="Close chat touch target"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: center; width: 44px"
+          >
+            <svg
+              data-pencil-id="LjQ7l"
+              data-pencil-name="Close chat icon"
+              viewBox="0 0 24 24"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="x"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+            >
+              <path
+                d="M5.736 5.039q-.433 .147-.65 .527-.07 .147-.07 .434 0 .287 .07 .434 .076 .14 2.783 2.853l2.713 2.713-2.713 2.713q-2.707 2.713-2.783 2.859-.07 .141-.07 .405 0 .263 .058 .41 .065 .14 .229 .31 .17 .164 .31 .229 .147 .058 .41 .058 .264 0 .405-.07 .146-.076 2.859-2.783l2.713-2.713 2.713 2.713q2.713 2.707 2.853 2.783 .147 .07 .411 .07 .263 0 .404-.058 .146-.065 .31-.229 .17-.17 .229-.31 .064-.147 .064-.41 0-.264-.076-.405-.07-.146-2.777-2.859l-2.713-2.713 2.713-2.713q2.707-2.713 2.777-2.853 .076-.147 .076-.434 0-.287-.07-.434-.17-.287-.48-.457-.1-.047-.17-.07-.071-.023-.264-.023-.193 0-.264 .023-.07 .023-.193 .07-.17 .1-2.853 2.789l-2.69 2.684-4.846-4.822q-.533-.504-.72-.651-.147-.093-.34-.093h-.047q-.24 0-.311 .023z"
+                fill="#ffffff"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-id="wV86E"
+          data-pencil-name="Pinned host message"
+          style="align-items: flex-start; background-color: #222222; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 5px; height: fit-content; justify-content: flex-start; padding: 10px 16px; width: 100%"
+        >
+          <div
+            data-pencil-id="BCCq8"
+            data-pencil-name="Pin attribution"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 7px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <svg
+              data-pencil-id="jpypa"
+              data-pencil-name="Pinned message icon"
+              viewBox="0 0 12 12"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="pin"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 12px; overflow: visible; width: 12px"
+            >
+              <path
+                d="M3.853 .516q-.264 .023-.516 .143-.278 .144-.483 .384-.203 .24-.299 .554-.024 .096-.035 .158-.012 .058-.012 .237 0 .217 .017 .32 .018 .099 .091 .269 .155 .372 .504 .63 .349 .258 .744 .281l.144 .012v.923q0 .937-.018 1.022-.017 .082-.041 .155-.05 .097-.164 .176-.114 .076-.545 .293-.551 .287-.635 .346-.206 .158-.355 .381-.149 .22-.211 .483-.023 .097-.029 .176-.006 .076-.006 .354 0 .276 .006 .343 .006 .065 .029 .147 .073 .193 .211 .348 .138 .156 .305 .241l.014 .011q.106 .05 .191 .074 .108 .011 .395 .023h2.353v1.969q0 .155 .029 .228 .032 .071 .103 .144 .073 .07 .161 .114 .091 .041 .199 .041 .108 0 .196-.041 .091-.044 .161-.114 .074-.073 .103-.144 .032-.073 .032-.228v-1.969h2.353q.287-.012 .395-.023 .085-.024 .191-.074l.014-.011q.167-.085 .305-.241 .138-.155 .211-.348 .023-.082 .029-.147 .006-.067 .006-.343 0-.278-.006-.354-.006-.079-.029-.176-.062-.263-.211-.483-.149-.223-.354-.381-.085-.059-.636-.346-.431-.217-.545-.293-.114-.079-.164-.176-.024-.073-.041-.155-.018-.085-.018-1.022v-.923l.144-.012q.395-.023 .744-.281 .349-.258 .504-.63 .073-.182 .091-.275 .017-.097 .017-.314-.011-.179-.017-.237-.006-.062-.03-.158-.096-.314-.301-.554-.203-.24-.481-.384-.252-.12-.539-.143-.155-.024-2.142-.024-1.986 0-2.129 .024zM8.209 1.547q.287 .132 .287 .457 0 .228-.158 .366-.155 .138-.407 .138-.071 0-.191 .032-.12 .029-.217 .076-.12 .073-.234 .188-.114 .111-.173 .243l-.011 .026q-.062 .106-.074 .179-.023 .097-.023 .337v2.062l.047 .132q.17 .542 .589 .829 .096 .059 .618 .331 .521 .27 .58 .326 .061 .052 .111 .134 .024 .062 .029 .109 .006 .047 .018 .228v.252h-6v-.252q.012-.181 .018-.228 .005-.047 .029-.109 .05-.082 .108-.14 .062-.062 .583-.325 .522-.267 .618-.326 .419-.287 .589-.829l.047-.132v-2.062q0-.24-.023-.337-.012-.073-.073-.179l-.012-.026q-.059-.132-.173-.243-.114-.115-.234-.188-.097-.047-.217-.076-.12-.032-.191-.032-.372 0-.504-.276-.108-.216-.014-.436 .096-.223 .325-.284 .059-.012 2.147-.012l2.101 .012z"
+                fill="#d9be75"
+              />
+            </svg>
+            <div
+              data-pencil-id="UgPrf"
+              data-pencil-name="Host pin label"
+              style='box-sizing: border-box; color: #D9BE75; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left'
+            >
+              Disematkan oleh Gen on Track
+            </div>
+          </div>
+          <div
+            data-pencil-id="ZAQQD"
+            data-pencil-name="Pinned message row"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="zbzgB"
+              data-pencil-name="Pinned sender profile picture"
+              style="align-items: center; border-radius: 100px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; overflow: hidden; position: relative; width: 28px"
+            >
+              <div
+                style="border-radius: inherit; height: 100%; left: 0; overflow: hidden; position: absolute; top: 0; width: 100%; z-index: 0"
+              >
+                <div
+                  style="background-image: url('assets/still-42.jpg'); background-repeat: no-repeat; background-size: 100% 100%; height: 100%; left: 0; position: absolute; top: 0; transform-origin: 0 0; transform: matrix(1, 0, 0, 1, 0, 0); width: 100%"
+                ></div>
+              </div>
+            </div>
+            <div
+              data-pencil-id="JKnY4"
+              data-pencil-name="Pinned message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="GdrC8"
+                data-pencil-name="Pinned sender username"
+                style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; width: 100%'
+              >
+                Gen on Track
+              </div>
+              <div
+                data-pencil-id="CPZjD"
+                data-pencil-name="Pinned chat prompt"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Lagu favoritmu dari Sheila on 7? Tulis di chat, ya.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-id="EaMal"
+          data-pencil-name="Live chat messages"
+          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 8px; justify-content: flex-start; padding: 12px 16px; width: 100%"
+        >
+          <div
+            data-pencil-id="WINJN"
+            data-pencil-name="Message from Aditya"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="YE22R"
+              data-pencil-name="Aditya avatar"
+              style="align-items: center; background-color: #B8C9F0; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+            >
+              <div
+                data-pencil-id="dclm3"
+                data-pencil-name="Aditya initial"
+                style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                A
+              </div>
+            </div>
+            <div
+              data-pencil-id="b7y6d"
+              data-pencil-name="Aditya message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="lni51"
+                data-pencil-name="Message author and role"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: 100%"
+              >
+                <div
+                  data-pencil-id="D1lni"
+                  data-pencil-name="Aditya username"
+                  style='box-sizing: border-box; color: #B8C9F0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Aditya
+                </div>
+                <div
+                  data-pencil-id="JUyW4"
+                  data-pencil-name="Host badge"
+                  style="align-items: center; background-color: #FFE50026; border-radius: 3px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 1px 5px; width: fit-content"
+                >
+                  <div
+                    data-pencil-id="lcDI4"
+                    data-pencil-name="Role label"
+                    style='box-sizing: border-box; color: #FFE500; font-family: "Readex Pro", system-ui, sans-serif; font-size: 9px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 9px; text-align: left; white-space: nowrap'
+                  >
+                    Host
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-id="o2Ie9A"
+                data-pencil-name="Aditya chat text"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Jakarta siap nyanyi bareng 🙌
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-id="oj4HT"
+            data-pencil-name="Message from Nadia Putri"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="mKNGY"
+              data-pencil-name="Nadia Putri avatar"
+              style="align-items: center; background-color: #DFB8CB; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+            >
+              <div
+                data-pencil-id="JpWu0"
+                data-pencil-name="Nadia Putri initial"
+                style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                N
+              </div>
+            </div>
+            <div
+              data-pencil-id="XeAaM"
+              data-pencil-name="Nadia Putri message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="Mt0H2"
+                data-pencil-name="Message author and role"
+                style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: 100%"
+              >
+                <div
+                  data-pencil-id="dbyLE"
+                  data-pencil-name="Nadia Putri username"
+                  style='box-sizing: border-box; color: #DFB8CB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+                >
+                  Nadia Putri
+                </div>
+                <div
+                  data-pencil-id="s0MNw"
+                  data-pencil-name="Moderator badge"
+                  style="align-items: center; background-color: #B8C9F026; border-radius: 3px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 1px 5px; width: fit-content"
+                >
+                  <div
+                    data-pencil-id="I29lCn"
+                    data-pencil-name="Role label"
+                    style='box-sizing: border-box; color: #B8C9F0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 9px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 9px; text-align: left; white-space: nowrap'
+                  >
+                    Moderator
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-id="OU0hj"
+                data-pencil-name="Nadia Putri chat text"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Sheila on 7 keren banget di panggung!
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-id="FXdV6"
+            data-pencil-name="Message from Rizky"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="bUhoM"
+              data-pencil-name="Rizky avatar"
+              style="align-items: center; background-color: #D9CA94; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+            >
+              <div
+                data-pencil-id="hsZnb"
+                data-pencil-name="Rizky initial"
+                style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                R
+              </div>
+            </div>
+            <div
+              data-pencil-id="Fhgfa"
+              data-pencil-name="Rizky message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="Ne9YS"
+                data-pencil-name="Rizky username"
+                style='box-sizing: border-box; color: #D9CA94; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Rizky
+              </div>
+              <div
+                data-pencil-id="eMN5n"
+                data-pencil-name="Rizky chat text"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Tennis Indoor rame banget! 🔥
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-id="O6jpLy"
+            data-pencil-name="Message from Dinda"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="t2Wr7V"
+              data-pencil-name="Dinda avatar"
+              style="align-items: center; background-color: #B9D4BB; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+            >
+              <div
+                data-pencil-id="lmFi8"
+                data-pencil-name="Dinda initial"
+                style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                D
+              </div>
+            </div>
+            <div
+              data-pencil-id="TsCEM"
+              data-pencil-name="Dinda message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="Y5Ii9V"
+                data-pencil-name="Dinda username"
+                style='box-sizing: border-box; color: #B9D4BB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Dinda
+              </div>
+              <div
+                data-pencil-id="UVdke"
+                data-pencil-name="Dinda chat text"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Nonton konser dari rumah 🎶
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-id="RZN8c"
+            data-pencil-name="Message from Fajar"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; width: 100%"
+          >
+            <div
+              data-pencil-id="b4us12"
+              data-pencil-name="Dinda avatar"
+              style="align-items: center; background-color: #B9D4BB; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 28px; justify-content: center; width: 28px"
+            >
+              <div
+                data-pencil-id="CjbFf"
+                data-pencil-name="Dinda initial"
+                style='box-sizing: border-box; color: #252525; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                F
+              </div>
+            </div>
+            <div
+              data-pencil-id="c7xvCD"
+              data-pencil-name="Dinda message content"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 4px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-id="Lm8Mf"
+                data-pencil-name="Dinda username"
+                style='box-sizing: border-box; color: #B9D4BB; font-family: "Readex Pro", system-ui, sans-serif; font-size: 11px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Fajar
+              </div>
+              <div
+                data-pencil-id="SL1jv"
+                data-pencil-name="Dinda chat text"
+                style='box-sizing: border-box; color: #E8E8E8; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: 19px; text-align: left; width: 100%'
+              >
+                Audio sama videonya jernih banget 👍
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-id="hNUNW"
+          data-pencil-name="Chat composer"
+          style="align-items: center; border-color: #333333; border-style: solid; border-width: 1px 0px 0px 0px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 8px; height: 67.5px; justify-content: flex-start; margin: -0.5px 0px 0px 0px; padding: 12px 16px; width: 390px"
+        >
+          <div
+            data-pencil-id="Tgews"
+            data-pencil-name="Message input"
+            style="align-items: center; background-color: #2B2B2B; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 0; gap: 4px; height: 44px; justify-content: flex-start; padding: 0px 4px 0px 14px"
+          >
+            <div
+              data-pencil-id="oxM5c"
+              data-pencil-name="Message placeholder"
+              style='box-sizing: border-box; color: #A8A8A8; flex: 1 1 0; font-family: "Readex Pro", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 400; letter-spacing: 0px; line-height: normal; text-align: left'
+            >
+              Tulis pesan...
+            </div>
+          </div>
+          <div
+            data-pencil-id="uX5nk"
+            data-pencil-name="Send chat message"
+            style="align-items: center; background-color: #FFFFFF; border-radius: 22px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 44px; justify-content: center; opacity: 0.42; width: 44px"
+          >
+            <svg
+              data-pencil-id="plD7M"
+              data-pencil-name="Send message icon"
+              viewBox="0 0 20 20"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="send"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+            >
+              <path
+                d="M17.759 .84q-.02 .019-.039 .019-.059 0-.86 .259l-7.421 2.544q-7.72 2.637-7.901 2.72-.376 .176-.566 .547-.191 .371-.113 .752 .039 .278 .21 .532 .171 .249 .41 .386 .142 .063 3.428 1.381 3.291 1.319 3.433 1.402 .2 .097 .298 .317 .063 .083 1.382 3.374 1.318 3.286 1.381 3.448 .137 .239 .386 .41 .254 .171 .532 .229 .342 .039 .669-.097 .332-.142 .513-.425 .117-.137 .22-.44 .298-.82 2.856-8.33 2.564-7.51 2.583-7.607 .02-.142 0-.303-.058-.518-.469-.845-.41-.332-.932-.273zM12.222 6.602l-3.242 3.217-2.842-1.137q-2.837-1.143-2.818-1.162l12.1-4.141q.02 0-3.198 3.223zM16.401 5.259q-.141 .381-2.08 6.04-1.821 5.361-1.84 5.381-.02 .019-.821-1.978l-1.479-3.681 6.44-6.441q0 0-.22 .679z"
+                fill="#111111"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-id="xfFzu"
+          data-pencil-name="Chat bottom safe area"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 24px; justify-content: center; width: 100%"
+        >
+          <div
+            data-pencil-id="lQ35i"
+            data-pencil-name="Home indicator"
+            style="background-color: #EEEEEE; border-radius: 2px; box-sizing: border-box; flex-shrink: 0; height: 4px; width: 134px"
+          ></div>
+        </div>
+      </div>
+    </div></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 7.0;
+tl.fromTo("#s06-in", { opacity: 0, x: 110, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.75, ease: "power3.out" }, 0);
+tl.to("#s06-in", { opacity: 0, x: -110, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s06-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s06-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s06-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9); tl.to("#s06-ph", { y: -16, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 2.0);
+headIn(0.25);
+window.__timelines["s06"] = tl;
+  </script>
+</template>

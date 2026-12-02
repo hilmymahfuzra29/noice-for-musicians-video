@@ -1,0 +1,10 @@
+{
+  "name": "noice-for-musicians-video",
+  "private": true,
+  "scripts": {
+    "preview": "hyperframes preview",
+    "render": "hyperframes render --output renders/noice-for-musicians.mp4",
+    "check": "hyperframes check"
+  },
+  "devDependencies": { "hyperframes": "0.10.7" }
+}

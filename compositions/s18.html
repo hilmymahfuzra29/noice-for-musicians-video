@@ -1,0 +1,311 @@
+<template>
+  <style>
+
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro.woff2') format('woff2');font-weight:160 700;}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.woff2') format('woff2');font-weight:100 900;}
+#root { position:absolute; inset:0; overflow:hidden; font-family:'Readex Pro',sans-serif; color:#121212; }
+.in { position:absolute; inset:0; }
+.drift { position:absolute; inset:0; transform-origin:50% 60%; }
+.head { position:absolute; left:160px; top:70px; width:1600px; display:flex; flex-wrap:wrap; justify-content:center; gap:4px 22px; z-index:20; }
+.word { position:relative; display:inline-block; font:700 74px/1.12 'Readex Pro',sans-serif; letter-spacing:-0.025em; white-space:nowrap; }
+.word .ch { display:inline-block; }
+.word .hl { position:absolute; left:-8px; right:-8px; bottom:6px; height:36px; background:#FAD810; border-radius:6px; z-index:-1; transform-origin:0 50%; transform:scaleX(0); }
+.rig { position:absolute; }
+.cmp { position:relative; }
+.cmp > div { position:relative !important; left:0 !important; top:0 !important; margin:0 !important; width:100% !important; height:100% !important; flex:none !important; }
+.card { position:absolute; border-radius:26px; overflow:hidden; background:#0d0d0d; box-shadow:0 40px 90px rgba(18,18,18,0.22), 0 6px 18px rgba(18,18,18,0.10); }
+.vid { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.pill { position:absolute; display:flex; align-items:center; gap:10px; border-radius:999px; font:700 24px 'Readex Pro',sans-serif; padding:8px 18px; }
+.live { background:#E5303A; color:#fff; }
+.cursor { position:absolute; left:0; top:0; width:44px; height:50px; transform-origin:4px 4px; opacity:0; z-index:60; }
+.ripple { position:absolute; left:0; top:0; width:90px; height:90px; border-radius:45px; border:4px solid #FAD810; opacity:0; z-index:59; }
+.bub { display:flex; gap:12px; align-items:flex-start; padding:10px 4px; }
+.bub .av { width:34px; height:34px; border-radius:17px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font:600 14px 'Readex Pro'; color:#222; }
+.bub .bn { font:600 15px 'Readex Pro'; margin-bottom:3px; }
+.bub .bx { font:400 18px/24px 'Readex Pro'; color:#EDEDED; }
+
+[data-pencil-id="AQCHV"]{visibility:hidden}
+[data-pencil-id="JyQP7"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="sCtoB"]{visibility:hidden}
+[data-pencil-id="HseG1"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="None"]{visibility:hidden}
+[data-pencil-id="bcnj5"]{overflow:hidden!important;justify-content:flex-end!important;min-height:0!important}
+[data-pencil-id="KBaUN"]{visibility:hidden}
+[data-pencil-id="KEppC"]{visibility:hidden}
+[data-pencil-id="UEsgu"]{visibility:hidden}\n[data-pencil-id='JHUDX']{display:none!important}
+  </style>
+  <div id="root" data-composition-id="s18" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-caption-zone>
+    
+    <div id="s18-in" class="in">
+      <div id="s18-head" class="head"><span class="word"><span class="ch">P</span><span class="ch">r</span><span class="ch">o</span><span class="ch">t</span><span class="ch">e</span><span class="ch">c</span><span class="ch">t</span><span class="ch">e</span><span class="ch">d</span></span><span class="word"><span class="ch">b</span><span class="ch">y</span></span><span class="word"><span class="hl"></span><span class="ch">D</span><span class="ch">R</span><span class="ch">M</span><span class="ch">.</span></span></div>
+      <div id="s18-drift" class="drift">
+<div id="s18-a" class="rig" style="left:150.7px;top:331.1px;width:778.6px;height:437.8px"><div class="cmp" style="width:916px;height:515px;zoom:0.85"><div
+                data-pencil-id="BQJ8X"
+                data-pencil-name="Live video player"
+                style="align-items: center; background-color: #10151C; border-radius: 4px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 515px; justify-content: flex-end; overflow: hidden; position: relative; width: 100%"
+              >
+                <div
+                  data-pencil-id="WAERi"
+                  data-pencil-name="Fictional artist — live concert on stage"
+                  style="background-image: url('assets/still-60.jpg'); background-position: center; background-repeat: no-repeat; background-size: cover; box-sizing: border-box; height: 515px; left: 0px; position: absolute; top: 0px; width: 916px; z-index: 0"
+                ><video id="s18-v" class="clip vid" src="assets/got.mp4" data-start="0" data-duration="7.0" data-media-start="15.00" data-track-index="0" muted playsinline style=""></video></div>
+                <div
+                  data-pencil-id="Tjttc"
+                  data-pencil-name="Translucent playback overlay"
+                  style="align-items: flex-start; background-image: linear-gradient(0deg, #000000D9 0%, #00000000 100%); background-repeat: no-repeat; background-size: 100% 100%; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 10px; height: fit-content; justify-content: flex-start; padding: 12px 16px; position: relative; width: 100%; z-index: 1"
+                >
+                  <div
+                    data-pencil-id="IuLZZ"
+                    data-pencil-name="Thin live broadcast indicator"
+                    style="align-items: flex-start; border-radius: 2px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 3px; justify-content: flex-start; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="WH3k3"
+                      data-pencil-name="Active Indicator"
+                      style="background-color: #F04452; border-radius: 2px; box-sizing: border-box; flex: 1 1 0; height: 3px"
+                    ></div>
+                  </div>
+                  <div
+                    data-pencil-id="T0Dxvu"
+                    data-pencil-name="Video playback controls"
+                    style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 16px; height: 48px; justify-content: space-between; overflow: hidden; width: 100%"
+                  >
+                    <div
+                      data-pencil-id="X6OEm8"
+                      data-pencil-name="Left"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 0; gap: 12px; height: fit-content; justify-content: flex-start"
+                    >
+                      <div
+                        data-pencil-id="YFVdM"
+                        data-pencil-name="Pause live video"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 10px; height: 48px; justify-content: center; padding: 10px; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="M70Dy"
+                          data-pencil-name="Pause playback"
+                          viewBox="0 0 24 24"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="pause"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+                        >
+                          <path
+                            d="M5.52 2.062q-.481 .1-.915 .528-.21 .217-.333 .398-.118 .182-.194 .469l-.07 .217v16.652l.07 .217q.076 .287 .194 .469 .123 .181 .333 .398 .411 .404 .915 .528 .216 .046 1.98 .046 1.764 0 1.981-.046 .503-.124 .914-.528 .211-.217 .328-.398 .123-.182 .199-.469l.07-.217v-16.652l-.07-.217q-.076-.287-.199-.469-.117-.181-.328-.398-.434-.428-.938-.528-.217-.046-1.969-.046-1.752 0-1.968 .046zM14.52 2.062q-.481 .1-.914 .528-.211 .217-.334 .398-.118 .182-.194 .469l-.07 .217v16.652l.07 .217q.076 .287 .194 .469 .123 .181 .334 .398 .41 .404 .914 .528 .216 .046 1.98 .046 1.764 0 1.981-.046 .503-.124 .914-.528 .211-.217 .328-.398 .123-.182 .199-.469l.07-.217v-16.652l-.07-.217q-.076-.287-.199-.469-.117-.181-.328-.398-.434-.428-.938-.528-.217-.046-1.969-.046-1.752 0-1.968 .046zM9 12v8.016h-3v-16.032h3zM18 12v8.016h-3v-16.032h3z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="aZ8o3"
+                        data-pencil-name="sound-control"
+                        style="background-color: #FFFFFF00; border-radius: 24px; box-sizing: border-box; flex-shrink: 0; height: 48px; position: relative; width: 48px"
+                      >
+                        <div
+                          data-pencil-id="GxKjc"
+                          data-pencil-name="Volume"
+                          style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; gap: 0px; height: 48px; justify-content: center; left: 0px; padding: 6px; position: absolute; top: 0px; width: 48px; z-index: 0"
+                        >
+                          <div
+                            data-pencil-id="mqk3B"
+                            data-pencil-name="Volume/middle/hover"
+                            style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: hidden; position: relative; width: 20px"
+                          >
+                            <svg
+                              data-pencil-id="T37mQ"
+                              data-pencil-name="Vector"
+                              viewBox="0 0 20 20"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              style="box-sizing: border-box; height: 20px; left: 0px; overflow: visible; position: absolute; top: 0px; width: 20px; z-index: 0"
+                            ></svg>
+                            <svg
+                              data-pencil-id="N6FBvr"
+                              data-pencil-name="Vector"
+                              viewBox="0 0 14 16"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              style="box-sizing: border-box; height: 16px; left: 3px; overflow: visible; position: absolute; top: 2px; width: 14px; z-index: 1"
+                            >
+                              <path
+                                d="M0 5v6h4.148l5.185 5v-16l-5.185 5zM14 8c0-1.77-1.058-3.29-2.593-4.03v8.05c1.535-.73 2.593-2.25 2.593-4.02z"
+                                fill="#ffffff"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-id="GUsx8"
+                        data-pencil-name="Live broadcast badge"
+                        style="align-items: center; background-color: #D92D3A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 36px; justify-content: center; padding: 8px 16px; width: fit-content"
+                      >
+                        <div
+                          data-pencil-id="UceS0"
+                          data-pencil-name="Live status dot"
+                          style="background-color: #FFFFFF; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; height: 6px; width: 6px"
+                        ></div>
+                        <div
+                          data-pencil-id="woVpS"
+                          data-pencil-name="Live broadcast indicator"
+                          style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 700; letter-spacing: 0.5px; line-height: 15px; text-align: center; white-space: nowrap'
+                        >
+                          LIVE
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-id="U3yfCM"
+                      data-pencil-name="Player display controls"
+                      style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-end; width: fit-content"
+                    >
+                      <div
+                        data-pencil-id="i2oAvR"
+                        data-pencil-name="Video quality settings"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="MuxbY"
+                          data-pencil-name="Video settings"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="settings"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M10.694 .945q-.048 .022-.242 .043-.51 .092-1.004 .376-.494 .285-.801 .682-.311 .376-.456 .731-.14 .349-.247 .897-.048 .284-.113 .451-.064 .166-.209 .311-.14 .14-.328 .242-.188 .097-.387 .14-.306 .043-.768-.134-.311-.129-.532-.172-.214-.049-.569-.049-.44-.021-.704 .049-.859 .172-1.477 .757-.612 .585-.854 1.391-.241 .8-.021 1.633 .263 .967 1.144 1.67 .285 .247 .414 .478 .134 .231 .134 .559 0 .328-.134 .559-.129 .231-.414 .478-.639 .505-.924 1.095-.333 .661-.333 1.375 0 .715 .333 1.375 .306 .597 .833 1.015 .531 .419 1.165 .57 .946 .242 1.982-.177 .398-.151 .747-.097 .354 .054 .65 .333 .295 .274 .365 .779 .086 .591 .328 1.079 .354 .725 1.058 1.177 .703 .451 1.514 .494 .972 .043 1.794-.473 .827-.516 1.198-1.418 .134-.354 .199-.806 .07-.451 .263-.692 .199-.242 .462-.376 .489-.221 1.079 0 .355 .155 .618 .214 .263 .054 .591 .054 .51 0 .972-.156 .682-.22 1.187-.725 .725-.703 .876-1.67 .155-.972-.285-1.875-.285-.59-.902-1.074-.307-.242-.441-.483-.129-.247-.129-.575 0-.328 .129-.559 .134-.231 .419-.478 .484-.37 .752-.811 .462-.682 .505-1.482 .043-.806-.322-1.531-.36-.725-1.032-1.176-.671-.451-1.439-.5-.397-.043-.752 .016-.349 .054-.768 .231-.328 .129-.559 .129-.231 0-.499-.129-.263-.134-.462-.376-.193-.241-.263-.692-.065-.452-.199-.806-.285-.682-.87-1.176-.58-.495-1.327-.65-.134-.043-.499-.065-.36-.021-.446 0zM11.483 2.884q.242 .108 .419 .285 .178 .177 .242 .397 .043 .108 .086 .414 .177 1.058 .881 1.762 .575 .596 1.386 .816 .198 .065 .317 .075 .123 .011 .456 .011 .392 0 .623-.043 .231-.043 .607-.199 .328-.134 .58-.134 .258 0 .543 .156 .129 .064 .295 .22 .167 .156 .231 .285 .134 .263 .134 .564 0 .295-.134 .558-.064 .156-.156 .258-.086 .097-.284 .247-1.209 .972-1.209 2.444 0 1.472 1.209 2.444 .241 .199 .359 .365 .124 .161 .172 .381 .108 .484-.091 .881-.064 .129-.231 .296-.166 .166-.295 .231-.307 .134-.554 .134-.241 0-.607-.145-.359-.145-.633-.199-.274-.054-.65-.032-.661 .021-1.187 .263-.725 .355-1.177 .962-.451 .601-.585 1.418-.043 .327-.086 .435-.064 .22-.242 .397-.177 .177-.397 .285-.129 .07-.21 .08-.075 .011-.295 .011-.22 0-.301-.011-.075-.01-.182-.08-.484-.22-.661-.656-.043-.112-.086-.375-.091-.575-.268-.946-.285-.639-.812-1.079-.526-.441-1.187-.618-.198-.065-.322-.075-.118-.011-.451-.011-.392 0-.623 .043-.231 .043-.607 .199-.328 .134-.585 .134-.253 0-.538-.134-.128-.065-.295-.231-.166-.167-.231-.296-.199-.397-.091-.881 .048-.22 .166-.381 .124-.166 .366-.365 .945-.752 1.165-1.896 .043-.194 .043-.548 0-.354-.043-.548-.22-1.122-1.144-1.896-.22-.15-.312-.247-.085-.102-.15-.258-.177-.37-.113-.746 .07-.376 .333-.661 .263-.285 .661-.354 .199-.022 .371 .005 .177 .021 .44 .129 .354 .134 .639 .188 .285 .054 .655 .032 .376-.021 .64-.075 .268-.059 .596-.231 .483-.242 .859-.618 .661-.682 .838-1.719 .043-.327 .086-.461 .064-.172 .231-.36 .166-.188 .328-.264 .166-.08 .284-.112 .124-.033 .323-.022 .198 .011 .273 .022 .081 .01 .21 .08zM10.431 7.391q-1.413 .241-2.267 1.299-.29 .35-.456 .704-.162 .355-.296 .816-.043 .172-.054 .307-.01 .129-.01 .483 0 .44 .043 .682 .043 .242 .177 .596 .263 .747 .832 1.322 .575 .569 1.322 .832 .354 .134 .596 .177 .242 .043 .682 .043 .44 0 .682-.043 .242-.043 .596-.177 .747-.263 1.316-.832 .575-.575 .838-1.322 .134-.354 .177-.596 .043-.242 .043-.682 0-.44-.043-.682-.043-.242-.177-.596-.327-.876-1.047-1.493-.715-.618-1.638-.817-.221-.043-.672-.054-.451-.01-.644 .033zM11.462 9.217q.44 .113 .822 .499 .386 .382 .499 .822 .043 .199 .043 .462 0 .263-.043 .44-.113 .462-.478 .838-.36 .371-.843 .505-.177 .043-.462 .043-.285 0-.462-.043-.483-.134-.849-.505-.359-.376-.472-.838-.043-.177-.043-.44 0-.263 .043-.462 .091-.354 .354-.682 .264-.328 .639-.505 .548-.285 1.252-.134z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="PGhfW"
+                        data-pencil-name="Mini player control"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="hLjHM"
+                          data-pencil-name="Mini player icon"
+                          viewBox="0 0 24 24"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="picture-in-picture-2"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 24px; overflow: visible; width: 24px"
+                        >
+                          <path
+                            d="M3.527 3.047q-.791 .123-1.429 .639-.633 .515-.92 1.283l-.024 .07q-.076 .217-.099 .434-.047 .31-.047 1.248v4.078q-.024 5.209 .023 5.496 .047 .551 .287 1.031 .317 .651 .903 1.084 .586 .428 1.283 .551 .217 .023 2.449 .023h1.969q.31 0 .428-.046 .363-.147 .556-.504 .071-.17 .071-.434 0-.264-.071-.434-.17-.31-.504-.48-.099-.047-.41-.047l-3.89-.047q-.358-.023-.481-.07-.117-.053-.299-.205-.176-.158-.228-.322l-.071-.147v-10.512l.071-.17q.076-.14 .228-.281 .158-.146 .299-.205 .147-.064 1.131-.064h12.791q1.295 0 1.658 .046 .24 0 .334 .1l.047 .047q.147 .094 .217 .217l.023 .023q.1 .117 .123 .24 .024 .118 .047 .504l.024 3.094 .07 .147q.076 .117 .217 .263 .146 .141 .275 .217 .135 .07 .422 .07 .287 0 .416-.07 .135-.076 .276-.217 .146-.146 .222-.263l.07-.147v-3.334q0-.363-.046-.504-.17-.89-.762-1.512-.586-.626-1.471-.867l-.24-.047-7.852-.023q-7.845 0-8.086 .047zM13.606 12.023q-.838 .123-1.5 .663-.657 .539-.92 1.306-.147 .358-.159 .709-.011 .346-.011 1.934l.023 1.676q0 .287 .047 .433 .17 .504 .363 .815 .194 .31 .504 .627 .504 .503 1.295 .72l.264 .071 3.334 .023q3.34 0 3.58-.023 .814-.123 1.459-.651 .65-.527 .937-1.295 .123-.357 .147-.691 .023-.34 .023-1.84 0-1.5-.023-1.834-.024-.34-.147-.697-.31-.791-.961-1.307-.644-.516-1.459-.639-.216-.023-3.398-.023-3.182 0-3.398 .023zM20.35 14.063q.363 .146 .556 .503l.071 .17v3.528l-.071 .17q-.193 .357-.556 .504-.117 .046-.551 .046h-2.807-2.806q-.434 0-.569-.058-.129-.065-.287-.194-.152-.134-.228-.287-.071-.158-.094-.504-.024-.351 0-1.576v-1.318q.023-.287 .047-.381 .17-.434 .603-.603 .094-.024 .598-.047h2.736 2.807q.434 0 .551 .047z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="l3oZgE"
+                        data-pencil-name="Cinematic View button"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="lcEKY"
+                          data-pencil-name="Cinematic View icon"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="rectangle-horizontal"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M3.105 4.641q-.881 .198-1.467 .848-.58 .65-.693 1.552-.043 .242-.043 3.959 0 3.717 .043 3.959 .043 .483 .264 .923 .241 .511 .692 .887 .452 .37 1.026 .547l.242 .086h15.662l.242-.086q.816-.247 1.353-.88 .537-.64 .629-1.477 .043-.242 .043-3.959 0-3.717-.043-3.959-.113-.902-.709-1.563-.591-.66-1.472-.837-.172-.043-1.273-.043h-6.622-6.559q-1.144 .021-1.315 .043zM18.482 6.445q.483 .065 .682 .505l.065 .156v7.788l-.065 .156q-.07 .129-.182 .252-.108 .118-.221 .178-.107 .053-.274 .085-.161 .033-7.487 .033-7.326 0-7.493-.033-.161-.032-.274-.085-.107-.06-.22-.178-.107-.123-.177-.252l-.065-.156v-7.788l.065-.156q.091-.199 .263-.338 .177-.145 .365-.177 .188-.033 7.515-.033 7.326 0 7.503 .043z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-id="kXRQd"
+                        data-pencil-name="Fullscreen control"
+                        style="align-items: center; background-color: #FFFFFF1A; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 48px; justify-content: center; width: 48px"
+                      >
+                        <svg
+                          data-pencil-id="Bnvmp"
+                          data-pencil-name="Fullscreen"
+                          viewBox="0 0 22 22"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="maximize"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          style="box-sizing: border-box; flex-shrink: 0; height: 22px; overflow: visible; width: 22px"
+                        >
+                          <path
+                            d="M4.093 1.891q-.682 .112-1.225 .553-.537 .44-.8 1.053l-.022 .069q-.134 .307-.166 .548-.032 .242-.032 1.429v1.762q0 .241 .043 .349 .134 .333 .462 .51 .155 .065 .386 .075 .231 .011 .371-.053 .145-.07 .274-.199 .134-.134 .204-.263l.064-.156 .022-3.191 .064-.155q.156-.328 .484-.484l.155-.064 3.191-.022 .156-.064q.129-.07 .257-.199 .135-.134 .199-.274 .07-.145 .059-.376-.01-.231-.08-.37-.065-.145-.21-.274-.139-.135-.274-.188-.129-.059-.37-.059h-1.408q-1.627 0-1.804 .043zM14.346 1.891q-.156 .069-.301 .204-.139 .129-.209 .274-.064 .139-.075 .37-.011 .231 .054 .376 .069 .14 .198 .274 .135 .129 .263 .199l.156 .064 3.191 .022 .155 .064q.328 .156 .484 .484l.064 .155 .022 3.191 .064 .156q.07 .129 .199 .263 .134 .129 .274 .199 .145 .064 .376 .053 .231-.01 .387-.075 .327-.177 .461-.51 .043-.108 .043-.349v-1.52l-.021-1.494q0-.263-.043-.397-.397-1.278-1.542-1.805-.22-.107-.44-.177-.156-.043-.408-.054-.253-.01-1.504-.01h-1.499q-.263 0-.349 .043zM2.508 13.793q-.198 .043-.365 .199-.161 .155-.252 .354-.043 .108-.043 .349v1.52l.021 1.494q0 .263 .043 .397 .462 1.52 1.982 1.982 .134 .043 .398 .043l1.493 .021h1.52q.241 0 .349-.043 .333-.134 .51-.462 .065-.155 .065-.397 0-.156-.011-.22-.011-.065-.054-.177-.07-.129-.215-.258-.139-.135-.274-.188-.129-.059-.349-.059h-1.278q-1.472 0-1.628-.043-.461-.092-.682-.527l-.064-.155-.022-3.191-.064-.156q-.07-.129-.193-.247-.119-.123-.253-.188-.129-.07-.317-.08-.182-.011-.317 .032zM19.008 13.793q-.198 .043-.354 .177-.151 .135-.242 .306-.043 .113-.043 .333l-.043 3.014-.064 .155q-.22 .435-.682 .527-.156 .043-1.628 .043h-1.278q-.22 0-.355 .059-.129 .053-.274 .188-.139 .129-.209 .258-.043 .112-.054 .177-.01 .064-.01 .22 0 .242 .064 .397 .177 .328 .51 .462 .108 .043 .349 .043h1.52l1.494-.021q.263 0 .397-.043 1.52-.462 1.982-1.982 .043-.134 .043-.397l.021-1.494v-1.52q0-.241-.043-.349-.134-.333-.456-.494-.317-.166-.645-.059z"
+                            fill="#ffffff"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-id="a6dAsf"
+                  data-pencil-name="Live viewers"
+                  style="align-items: center; background-color: #00000080; border-radius: 24px; box-sizing: border-box; display: flex; flex-direction: row; gap: 6px; height: 36px; justify-content: center; left: 16px; padding: 8px 10px; position: absolute; top: 16px; width: fit-content; z-index: 2"
+                >
+                  <svg
+                    data-pencil-id="WGHbB"
+                    data-pencil-name="Viewer count icon"
+                    viewBox="0 0 14 14"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="eye"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    style="box-sizing: border-box; flex-shrink: 0; height: 14px; overflow: visible; width: 14px"
+                  >
+                    <path
+                      d="M6.679 2.352q-1.234 .041-2.389 .54-1.152 .495-2.051 1.377-.95 .926-1.47 2.058-.109 .253-.147 .379-.034 .127-.034 .294 0 .167 .034 .287 .038 .12 .133 .356 .38 .827 .974 1.541 .595 .714 1.337 1.248 1.456 1.005 3.291 1.203 .209 .027 .643 .027 .434 0 .629-.027 1.206-.127 2.249-.602 1.042-.478 1.883-1.288 .964-.94 1.484-2.102 .095-.236 .13-.356 .037-.12 .037-.287 0-.167-.037-.287-.035-.12-.13-.356-.366-.786-.933-1.483-.564-.701-1.279-1.22-.841-.615-1.828-.95-.988-.339-2.024-.366-.208 0-.502 .014zM7.673 3.541q1.47 .167 2.673 1.053 1.203 .882 1.819 2.225l.085 .181-.085 .195q-.629 1.347-1.832 2.222-1.204 .875-2.731 1.056-.182 .013-.602 .013-.42 0-.602-.013-1.107-.127-2.054-.622-.943-.499-1.657-1.327-.517-.615-.852-1.343l-.085-.181 .085-.181q.435-.954 1.19-1.695 .755-.742 1.75-1.163 .909-.393 1.945-.447 .14-.014 .461 0 .321 .013 .492 .027zM6.638 4.703q-.899 .154-1.443 .827-.184 .222-.29 .448-.103 .226-.188 .52-.028 .109-.034 .194-.007 .082-.007 .308 0 .28 .027 .434 .027 .154 .113 .379 .167 .476 .53 .841 .365 .363 .841 .53 .225 .086 .379 .113 .154 .027 .434 .027 .28 0 .434-.027 .154-.027 .38-.113 .475-.167 .837-.53 .366-.365 .533-.841 .086-.225 .113-.379 .027-.154 .027-.434 0-.28-.027-.434-.027-.154-.113-.379-.208-.558-.666-.951-.455-.393-1.043-.519-.14-.028-.427-.034-.287-.007-.41 .02zM7.294 5.865q.28 .072 .523 .318 .246 .243 .318 .523 .027 .127 .027 .294 0 .167-.027 .28-.072 .294-.304 .533-.229 .236-.537 .322-.113 .027-.294 .027-.181 0-.294-.027-.308-.086-.54-.322-.229-.239-.301-.533-.027-.113-.027-.28 0-.167 .027-.294 .058-.226 .226-.434 .167-.209 .407-.321 .348-.181 .796-.086z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-id="ODn84"
+                    data-pencil-name="Current users count"
+                    style='box-sizing: border-box; color: #FFFFFF; font-family: "Readex Pro", system-ui, sans-serif; font-size: 12px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: 15px; text-align: left; white-space: nowrap'
+                  >
+                    1,3 rb menonton
+                  </div>
+                </div>
+              </div></div><div class="pill" style="right:20px;top:16px;background:#FAD810;color:#111;z-index:5"><svg viewBox="0 0 64 70" width="26" height="28"><g class="shackle"><path d="M20 34 V22 a12 12 0 0 1 24 0 V34" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/></g><rect x="12" y="32" width="40" height="32" rx="7" fill="#111"/><circle cx="32" cy="46" r="4.5" fill="#FAD810"/><rect x="29.8" y="47" width="4.4" height="9" rx="2.2" fill="#FAD810"/></svg>DRM</div></div><div id="s18-b" class="card" style="left:990px;top:331px;width:779px;height:438px;background:#050505;border-radius:10px"><div class="pill" style="left:20px;top:18px;color:#fff"><span id="s18-dot" style="width:16px;height:16px;border-radius:8px;background:#E5303A;display:inline-block"></span>REC</div></div><div id="s18-la" class="rig" style="left:150px;top:800px;width:780px;text-align:center;font:600 34px 'Readex Pro'">On Noice</div><div id="s18-lb" class="rig" style="left:990px;top:800px;width:780px;text-align:center;font:600 34px 'Readex Pro'">Screen recording</div>
+      </div>
+    </div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const DUR = 7.0;
+tl.fromTo("#s18-in", { opacity: 0, x: 110, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.75, ease: "power3.out" }, 0);
+tl.to("#s18-in", { opacity: 0, x: -110, filter: "blur(10px)", duration: 0.5, ease: "power2.in" }, DUR - 0.5);
+tl.fromTo("#s18-drift", { scale: 1 }, { scale: 1.035, duration: DUR, ease: "none" }, 0);
+const headIn = (t) => {
+  tl.fromTo("#s18-head .ch", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out", stagger: 0.014 }, t);
+  tl.fromTo("#s18-head .hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut", stagger: 0.12 }, t + 0.45);
+};
+const pop = (sel, t, rot = -4, from = 0.85, y = 80, d = 0.8) => tl.fromTo(sel, { opacity: 0, scale: from, rotation: rot, y: y },
+  { opacity: 1, scale: 1, rotation: 0, y: 0, duration: d, ease: "back.out(1.4)" }, t);
+const click = (cur, rip, x, y, t) => {
+  tl.to(cur, { scale: 0.82, duration: 0.08 }, t); tl.to(cur, { scale: 1, duration: 0.14 }, t + 0.08);
+  tl.fromTo(rip, { x: x - 45, y: y - 45, scale: 0.2, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+};
+const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.to(sel, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.08); };
+const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
+const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
+
+
+tl.fromTo("#s18-a", { opacity: 0, x: -300, rotation: -6 }, { opacity: 1, x: 0, rotation: 0, duration: 0.8, ease: "back.out(1.3)" }, 0.4);
+tl.fromTo("#s18-b", { opacity: 0, x: 300, rotation: 6 }, { opacity: 1, x: 0, rotation: 0, duration: 0.8, ease: "back.out(1.3)" }, 1.4);
+tl.fromTo(["#s18-la", "#s18-lb"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, stagger: 1.0 }, 1.0);
+tl.fromTo("#s18-dot", { opacity: 1 }, { opacity: 0.2, duration: 0.4, repeat: 9, yoyo: true }, 1.8);
+
+headIn(0.25);
+window.__timelines["s18"] = tl;
+  </script>
+</template>
