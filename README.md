@@ -28,6 +28,7 @@ npm run check     # lint + layout checks
 | `assets/pay/` | Payment logos |
 | `assets/music.wav`, `assets/sfx.wav` | Original synthesized music + sound effects (no band audio — copyright) |
 | `tools/` | The Python/Node scripts that generated the scenes from the Pencil HTML exports |
+| `design/Live Streaming.pen` | Source Pencil (pen.dev) file with all Noice Live screens (desktop + mobile). Open in Pencil; it reads images from `design/images/` |
 
 ### Shot list
 
