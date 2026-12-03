@@ -1788,7 +1788,7 @@ const press = (sel, t) => { tl.to(sel, { scale: 0.93, duration: 0.08 }, t); tl.t
 const P = (scope, id) => document.querySelector(scope + " [data-pencil-id='" + id + "']");
 const moveCur = (cur, x0, y0, x1, y1, t, d = 0.8) => tl.fromTo(cur, { x: x0, y: y0, opacity: 0 }, { x: x1, y: y1, opacity: 1, duration: d, ease: "power3.inOut" }, t);
 
-pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9); tl.to("#s06-ph", { y: -16, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 2.0);
+pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9);
 headIn(0.25);
 window.__timelines["s06"] = tl;
   </script>

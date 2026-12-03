@@ -225,7 +225,7 @@ def s06(a):
           f'<div style="position:absolute;left:124px;top:12px;width:108px;height:30px;border-radius:15px;background:#000"></div>'
           f'<div style="position:absolute;left:18px;top:296px;color:#fff;font:700 17px \'Readex Pro\'">SHEILA ON 7 — GEN ON TRACK</div>'
           f'<div style="position:absolute;left:18px;top:340px;width:320px">{chat}{chat}</div></div>')
-    js = 'pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9); tl.to("#s06-ph", { y: -16, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 2.0);'
+    js = 'pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9);'
     return lap + ph, js, None
 add("s06", 7.0, s06)
 
@@ -583,7 +583,7 @@ def s06(a):
            f'<div style="position:absolute;left:0;top:596px;width:1060px;height:30px;border-radius:0 0 28px 28px;background:linear-gradient(#cfcfcf,#9a9a9a)"></div></div>')
     ph = (f'<div id="s06-ph" class="rig" style="left:1300px;top:230px;width:380px;height:800px;border-radius:58px;background:#111;border:12px solid #2a2a2a;box-sizing:border-box;overflow:hidden;box-shadow:0 40px 90px rgba(18,18,18,0.25)">'
           f'<div style="position:absolute;left:0;top:0;width:390px;height:868px;zoom:0.913">{mob}</div></div>')
-    js = 'pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9); tl.to("#s06-ph", { y: -16, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 2.0);'
+    js = 'pop("#s06-lap", 0.4, -4, 0.85, 140, 0.9); pop("#s06-ph", 1.0, 6, 0.8, 160, 0.9);'
     return lap + ph, js, None
 
 def s07(a):
